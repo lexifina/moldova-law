@@ -1,0 +1,17 @@
+# Hotărârea Parlamentului nr. 466-XV din 27.09.2001 asupra proiectului de Lege pentru completarea Codului penal şi a Codului de procedură penală
+
+HOTĂRÎRE asupra proiectului de Lege pentru completarea Codului penal şi a Codului de procedură penală
+
+Parlamentul adoptă prezenta hotărîre.
+
+Art. 1. - Se aprobă în primă lectură proiectul de Lege pentru completarea Codului penal şi a Codului de procedură penală (nr. de intrare 1835 din 5 iulie 2001).
+
+Art. 2. - Comisia juridică, pentru numiri şi imunităţi va
+
+îmbunătăţi proiectul de lege menţionat, ţinînd cont de obiecţiile şi propunerile făcute de deputaţi, şi îl va prezenta Parlamentului pentru a fi examinat în a doua lectură.
+
+Art. 3. - Prezenta hotărîre intră în vigoare la data adoptării. Eugenia OSTAPCIUC
+
+PREȘEDINTELE PARLAMENTULUI
+
+Chişinău, 27 septembrie 2001. Nr. 466-XV.
