@@ -1,0 +1,9 @@
+# Legea nr. 163-XV din 04.04.2003 pentru modificarea și completarea articolului 1529nbsp;din Codul cu privire la contravențiile administrative
+
+LEGE pentru modificarea și completarea articolului 1529 din Codul cu privire la contravențiile administrative
+
+Parlamentul adoptă prezenta lege organică. Articol unic. – Articolul 1529 din Codul cu privire la contravențiile administrative, aprobat prin Legea R.S.S. Moldovenești din 29 martie 1985 (Veștile Sovietului Suprem și ale Guvernului R.S.S. Moldovenești, 1985, nr.3, art.47), cu modificările ulterioare, se modifică și se completează după cum urmează: dispoziția alineatului al doilea va avea următorul cuprins: „Defectarea intenționată a memoriei fiscale a mașinii de casă și control sau înlocuirea ei fără acordul organului fiscal”; dispoziția alineatului al treilea va avea următorul cuprins: „Lipsa registrului mașinii de casă și control pentru înregistrarea cronologică a datelor fiscale stocate în memoria fiscală sau completarea lui neregulată”; dispoziția alineatului al patrulea va avea următorul cuprins: „Efectuarea decontărilor cu consumatorii fără utilizarea mașinii de casă și control sau emiterea bonului de casă pe care nu sînt imprimate toate elementele obligatorii, sau nepredarea intenționată a bonului de casă consumatorului”; dispoziția alineatului al cincilea va avea următorul cuprins: „Păstrarea în sertarul pentru bani al mașinii de casă și control a unei sume mai mari de 50 de lei neînregistrate în mașină în modul stabilit”; se introduce în final un nou alineat, cu următorul cuprins: „Neimprimarea benzilor de control sau nimicirea lor pînă la expirarea termenului de păstrare (arhivare) – atrage după sine aplicarea unei amenzi în mărime de la zece la cincizeci de salarii minime.”
+
+PREȘEDINTELE PARLAMENTULUI Eugenia OSTAPCIUC
+
+Chișinău, 4 aprilie 2003. Nr. 163-XV.
