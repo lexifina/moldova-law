@@ -1,0 +1,21 @@
+# Legea nr. 121-XV din 03.05.2001 cu privire la protecţia socială suplimentară a invalizilor de război, a participanţilor la cel de-al doilea război mondial şi a familiilor lor
+
+LEGE 280 cu privire la protecţia socială suplimentară a invalizilor de război, a participanţilor la cel de-al doilea război mondial şi a familiilor lor
+
+Parlamentul adoptă prezenta lege organică. Prezenta lege stabileşte modul de acordare a protecţiei sociale suplimentare invalizilor de război, participanţilor la cel de-al doilea război mondial şi familiilor lor. Art.1. - Se stabileşte, începînd cu 1 mai 2001, o alocaţie lunară de stat invalizilor de război, participanţilor la cel de-al doilea război mondial din rîndul beneﬁciarilor de pensii de stat şi familiilor lor. Art.2. - Cuantumul alocaţiei lunare de stat se stabileşte în funcţie de categoria beneﬁciarilor, după cum urmează: 1) invalizilor de război (militarilor, persoanelor din corpul de comandă şi din trupele organelor afacerilor interne şi din sistemul penitenciar, a căror invaliditate este cauzată de rănire, contuzionare sau schilodire în perioada celui de-al doilea război mondial, la lichidarea consecinţelor avariei de la C.A.E.Cernobîl, în perioada participării la acţiunile de luptă pe teritoriul altor state,
+
+în timpul acţiunilor de luptă pentru apărarea integrităţii teritoriale şi independenţei Republicii Moldova, în timpul îndeplinirii altor îndatoriri de serviciu militar ori este cauzată de afecţiuni legate de aﬂarea pe front, în detaşamente şi formaţiuni de partizani, în organizaţii şi grupe ilegale în perioada celui de-al doilea război mondial, precum şi legate de participarea la lichidarea consecinţelor avariei de la C.A.E.Cernobîl sau la acţiunile de luptă în timp de pace): de gradul I – 400 de lei; de gradul II – 300 de lei; de gradul III – 250 de lei; 2) participanţilor la cel de-al doilea război mondial din rîndul militarilor care şi-au satisfăcut serviciul militar în componenţa armatei de operaţii, detaşamentelor şi formaţiunilor de partizani, din rîndul membrilor organizaţiilor şi grupelor ilegale, foştilor deţinuţi în lagărele de concentrare fasciste şi în ghetouri – 200 de lei;
+
+nr. 51
+
+3) soţilor supravieţuitori, inapţi de muncă, ai participanţilor la cel de-al doilea război mondial sau la acţiuni de luptă în timp de pace din rîndurile militarilor, căzuţi la datorie, sau ai invalizilor de război decedaţi, dacă nu s-au recăsătorit – 100 de lei; 4) copiilor participanţilor la ce-al doilea război mondial sau la acţiuni de luptă în timp de pace din rîndurile militarilor, căzuţi la datorie, sau ai invalizilor de război decedaţi, pînă la atingerea vîrstei de 18 ani sau după această vîrstă, dacă îşi continuă studiile în instituţiile de învăţămînt la cursurile de zi pînă la terminarea studiilor, însă cel mult pînă la atingerea vîrstei de 23 de ani, – 100 de lei pentru ﬁecare; 5) unuia dintre părinţii, inapţi de muncă, ai participanţilor (din rîndurile militarilor) la acţiunile de luptă în timp de pace şi la acţiunile de luptă pentru apărarea integrităţii teritoriale şi independenţei Republicii Moldova căzuţi la datorie – 100 de lei; 6) persoanelor care au lucrat ca angajaţi civili în armata de operaţii în anii celui de-al doilea război mondial – 50 de lei;
+
+7) persoanelor decorate cu ordine şi medalii pentru muncă asiduă şi serviciu militar impecabil în spatele frontului în anii celui de-al doilea război mondial – 50 de lei; 8) persoanelor care s-au aﬂat în oraşul Sankt-Petersburg (Leningrad) în perioada blocadei (8 septembrie 1941 - 27 ianuarie 1944) – 50 de lei. Persoanelor care se încadrează în două sau mai multe categorii de beneﬁciari li se stabileşte o singură alocaţie, la alegere. Art.3. - Alocaţiile lunare de stat, prevăzute de prezenta lege, se stabilesc şi se plătesc de către organele abilitate cu dreptul de stabilire şi achitare a pensiei.
+
+Art. 4. - Cheltuielile legate de stabilirea şi plata alocaţiilor lunare de stat, prevăzute de prezenta lege, se suportă din mijloacele bugetului de stat.
+
+Art. 5. - În scopul asigurării executării prezentei legi, Guvernul, în termen de 10 zile, va prezenta Parlamentului propuneri privind modiﬁcarea Legii bugetului pe anul 2001.
+
+PREȘEDINTELE PARLAMENTULUI Eugenia OSTAPCIUC
+
+Chişinău, 3 mai 2001. Nr. 121-XV.
