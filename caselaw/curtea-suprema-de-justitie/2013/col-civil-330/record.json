@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2rh-126/13, din 15.05.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 330,
+  "number": "2rh-126/13",
+  "decision_date": "2013-05-15",
+  "decision_date_source_quote": "15 mai               2013",
+  "record_date": "2013-05-15",
+  "in_force": "2013-05-15",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=330",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=330",
+  "source_sha256": "7eda49172192c7c198eb537aed951af6d40206333b05e410dc03f02afbe8d5c3",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 673
+  },
+  "first_law": null
+}
