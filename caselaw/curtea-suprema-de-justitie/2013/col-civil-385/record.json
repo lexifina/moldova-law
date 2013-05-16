@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 3ra-986/13, din 16.05.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 385,
+  "number": "3ra-986/13",
+  "decision_date": "2013-05-16",
+  "decision_date_source_quote": "16 mai    2013",
+  "record_date": "2013-05-16",
+  "in_force": "2013-05-16",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=385",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=385",
+  "source_sha256": "1ce290676d7ce0c8d5a2f23a39ccc7f28bb24e3d1e0f85bfcdb2092482e943e8",
+  "pdf_pages": 1,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 144
+  },
+  "first_law": null
+}
