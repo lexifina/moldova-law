@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-1463/13, din 16.05.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 384,
+  "number": "2ra-1463/13",
+  "decision_date": "2013-05-16",
+  "decision_date_source_quote": "16  mai    2013",
+  "record_date": "2013-05-16",
+  "in_force": "2013-05-16",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=384",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=384",
+  "source_sha256": "c3424e358084f13ba1f7acead30bad5fff2c0d4cb2bb807e80392bfc3e99062e",
+  "pdf_pages": 1,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 155
+  },
+  "first_law": null
+}
