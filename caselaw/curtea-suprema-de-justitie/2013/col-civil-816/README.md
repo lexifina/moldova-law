@@ -1,0 +1,8 @@
+# Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-1316/13, din 29.05.2013
+
+- Date: 2013-05-29
+- Court: Curtea Supremă de Justiție a Republicii Moldova
+- Database: Colegiul civil, comercial și de contencios administrativ (https://jurisprudenta.csj.md/db_col_civil.php)
+- Official PDF: https://jurisprudenta.csj.md/search_col_civil.php?id=816
+- PDF SHA-256: `11504cb735fcf02437b294097f45cae84aef4b861e6b9ab9ee112968cedb2b58`
+- Text: the official PDF's text layer as published (anonymised as published).
