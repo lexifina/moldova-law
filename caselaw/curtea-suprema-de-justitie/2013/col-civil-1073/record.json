@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2rc-209/13, din 12.06.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 1073,
+  "number": "2rc-209/13",
+  "decision_date": "2013-06-12",
+  "decision_date_source_quote": "12 iunie          2013",
+  "record_date": "2013-06-12",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=1073",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=1073",
+  "source_sha256": "be20389213fd644b90dddd766ea3de29bd174289ca4a8a7f196438c722047dbb",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 839
+  },
+  "first_law": null
+}
