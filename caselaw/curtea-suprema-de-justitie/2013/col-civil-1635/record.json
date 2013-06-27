@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-2147/13, din 27.06.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 1635,
+  "number": "2ra-2147/13",
+  "decision_date": "2013-06-27",
+  "decision_date_source_quote": "27 iunie    2013",
+  "record_date": "2013-06-27",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=1635",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=1635",
+  "source_sha256": "d719299250368a0904b8a96b382817356452dd71825d3e53f5860c87f0dca601",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1038
+  },
+  "first_law": null
+}
