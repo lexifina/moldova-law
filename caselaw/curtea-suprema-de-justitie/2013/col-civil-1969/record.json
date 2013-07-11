@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-2283/13, din 11.07.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 1969,
+  "number": "2ra-2283/13",
+  "decision_date": "2013-07-11",
+  "decision_date_source_quote": "11 iulie    2013",
+  "record_date": "2013-07-11",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=1969",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=1969",
+  "source_sha256": "53fdaceca6d561533548abdcba275c0dca87f91a6b58d3c86e559b48ddda3ae8",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1140
+  },
+  "first_law": null
+}
