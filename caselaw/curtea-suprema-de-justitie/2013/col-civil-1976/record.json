@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ac-91/13, din 17.07.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 1976,
+  "number": "2ac-91/13",
+  "decision_date": "2013-07-17",
+  "decision_date_source_quote": "17 iulie  2013",
+  "record_date": "2013-07-17",
+  "in_force": "2013-07-17",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=1976",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=1976",
+  "source_sha256": "15bd4daab1b2a1c6efd4ab5541424a56ca8b9ec0db697a3f1b80b65544cd37e5",
+  "pdf_pages": 2,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 765
+  },
+  "first_law": null
+}
