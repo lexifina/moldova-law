@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-2190/13, din 17.07.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 2089,
+  "number": "2ra-2190/13",
+  "decision_date": "2013-07-17",
+  "decision_date_source_quote": "17  iulie       2013",
+  "record_date": "2013-07-17",
+  "in_force": "2013-07-17",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=2089",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=2089",
+  "source_sha256": "fcdba06453c8b92335fc0e189bc848525adb24db34a7e26a2c7097900d77cc40",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1015
+  },
+  "first_law": null
+}
