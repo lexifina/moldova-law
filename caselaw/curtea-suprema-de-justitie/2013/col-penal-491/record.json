@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1cc-16/2013, din 30.07.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 491,
+  "number": "1cc-16/2013",
+  "decision_date": "2013-07-30",
+  "decision_date_source_quote": "30 iulie 2013",
+  "record_date": "2013-07-30",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=491",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=491",
+  "source_sha256": "03e777146a8099829f7e509353707ffba618a89b2a4ba6ef88e61693809d8f61",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 803
+  },
+  "first_law": null
+}
