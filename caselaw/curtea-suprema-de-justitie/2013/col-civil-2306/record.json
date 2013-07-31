@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2cc-44/13, din 31.07.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 2306,
+  "number": "2cc-44/13",
+  "decision_date": "2013-07-31",
+  "decision_date_source_quote": "31 iulie  2013",
+  "record_date": "2013-07-31",
+  "in_force": "2013-07-31",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=2306",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=2306",
+  "source_sha256": "5bdbdf1283f5faf6dd0fe05a470c49f916204e03bf95f4c97832aac6239b571e",
+  "pdf_pages": 2,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 628
+  },
+  "first_law": null
+}
