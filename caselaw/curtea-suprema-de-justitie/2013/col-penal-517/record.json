@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1r-arest-11/2013, din 13.08.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 517,
+  "number": "1r-arest-11/2013",
+  "decision_date": "2013-08-13",
+  "decision_date_source_quote": "13 august 2013",
+  "record_date": "2013-08-13",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=517",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=517",
+  "source_sha256": "e2c78aaecfa98191a6d862bd3f73ceca62da696ebb15891904fd9d4048bf21bd",
+  "pdf_pages": 4,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1492
+  },
+  "first_law": null
+}
