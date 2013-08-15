@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-2058/13, din 15.08.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 2533,
+  "number": "2ra-2058/13",
+  "decision_date": "2013-08-15",
+  "decision_date_source_quote": "15 august 2013",
+  "record_date": "2013-08-15",
+  "in_force": "2013-08-15",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=2533",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=2533",
+  "source_sha256": "4c375b2596e9e01bd48826a7c07dcc9b8d6ff4a45449948e39e8fedf80fe2328",
+  "pdf_pages": 8,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3615
+  },
+  "first_law": null
+}
