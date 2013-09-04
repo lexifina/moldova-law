@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-2926/13, din 04.09.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 2785,
+  "number": "2ra-2926/13",
+  "decision_date": "2013-09-04",
+  "decision_date_source_quote": "4 septembrie 2013",
+  "record_date": "2013-09-04",
+  "in_force": "2013-09-04",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=2785",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=2785",
+  "source_sha256": "af9c3f583bd391cde5dc1fe4124299eb67e4b844f177f367501b61e6b1b06e2b",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1043
+  },
+  "first_law": null
+}
