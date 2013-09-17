@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1-cs- 93/2013, din 17.09.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 562,
+  "number": "1-cs- 93/2013",
+  "decision_date": "2013-09-17",
+  "decision_date_source_quote": "17  septembrie 2013",
+  "record_date": "2013-09-17",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=562",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=562",
+  "source_sha256": "8614f1f410c9ec097bb9b64fd2631ca7f2533ef3b5cc38e2ee297075f1876c2d",
+  "pdf_pages": 1,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 286
+  },
+  "first_law": null
+}
