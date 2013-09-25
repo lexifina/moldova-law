@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2rc-344/13, din 25.09.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 3458,
+  "number": "2rc-344/13",
+  "decision_date": "2013-09-25",
+  "decision_date_source_quote": "25 septembrie  2013",
+  "record_date": "2013-09-25",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=3458",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=3458",
+  "source_sha256": "8ff23c72ef73a55f902172e8ad035c09c51785a17da75b0bd97dfaa62bf8f623",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 950
+  },
+  "first_law": null
+}
