@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2rac-455/13, din 25.09.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 3636,
+  "number": "2rac-455/13",
+  "decision_date": "2013-09-25",
+  "decision_date_source_quote": "25 septembrie  2013",
+  "record_date": "2013-09-25",
+  "in_force": "2013-09-25",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=3636",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=3636",
+  "source_sha256": "aacf37c3affb927a98e4bb9b5de40a3f95c25fbc291dc43d22eb95ae572f7800",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1107
+  },
+  "first_law": null
+}
