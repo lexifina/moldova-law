@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-2769/13, din 26.09.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 3670,
+  "number": "2ra-2769/13",
+  "decision_date": "2013-09-26",
+  "decision_date_source_quote": "26 septembrie    2013",
+  "record_date": "2013-09-26",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=3670",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=3670",
+  "source_sha256": "9ec83d940e540426253d8224fe5ef87f5abbe5841c484466b3f771730a025f59",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1154
+  },
+  "first_law": null
+}
