@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2r-730/13, din 09.10.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 3909,
+  "number": "2r-730/13",
+  "decision_date": "2013-10-09",
+  "decision_date_source_quote": "09 octombrie           2013",
+  "record_date": "2013-10-09",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=3909",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=3909",
+  "source_sha256": "2cf2e930132f38737ea82b5f9477a47e5439d70fb2ab2f9d13006de20d801f83",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 907
+  },
+  "first_law": null
+}
