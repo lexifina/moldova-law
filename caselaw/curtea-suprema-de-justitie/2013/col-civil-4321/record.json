@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 3ra-1587/13, din 17.10.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 4321,
+  "number": "3ra-1587/13",
+  "decision_date": "2013-10-17",
+  "decision_date_source_quote": "17 octombrie 2013",
+  "record_date": "2013-10-17",
+  "in_force": "2013-10-17",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=4321",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=4321",
+  "source_sha256": "0447d22e5e973e511cc3217c1773d6da0f3fea80acac7ebd76f4083c7a0b7ed1",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1004
+  },
+  "first_law": null
+}
