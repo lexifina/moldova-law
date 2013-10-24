@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-3466/13, din 24.10.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 4547,
+  "number": "2ra-3466/13",
+  "decision_date": "2013-10-24",
+  "decision_date_source_quote": "24 octombrie 2013",
+  "record_date": "2013-10-24",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=4547",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=4547",
+  "source_sha256": "aedd85fbd97b454ef1f4e16734fb7c2169268e5fb4adfac85f3f1fe948d829d2",
+  "pdf_pages": 4,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1602
+  },
+  "first_law": null
+}
