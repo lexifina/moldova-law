@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2rac-508/13, din 25.10.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 4571,
+  "number": "2rac-508/13",
+  "decision_date": "2013-10-25",
+  "decision_date_source_quote": "25 octombrie 2013",
+  "record_date": "2013-10-25",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=4571",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=4571",
+  "source_sha256": "2cb42ddbc8df4740d48b98f6efb72461e71294ed66da1a2436af52ca1ad6a188",
+  "pdf_pages": 9,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 4532
+  },
+  "first_law": null
+}
