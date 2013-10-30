@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2rc-367/13, din 30.10.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 4731,
+  "number": "2rc-367/13",
+  "decision_date": "2013-10-30",
+  "decision_date_source_quote": "30 octombrie 2013",
+  "record_date": "2013-10-30",
+  "in_force": "2013-10-30",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=4731",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=4731",
+  "source_sha256": "340bdf1718d37ea0cf7bae0aea333e210a34880627c38f224db6347845700ee3",
+  "pdf_pages": 5,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1725
+  },
+  "first_law": null
+}
