@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-3299/13, din 30.10.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 4581,
+  "number": "2ra-3299/13",
+  "decision_date": "2013-10-30",
+  "decision_date_source_quote": "30 octombrie  2013",
+  "record_date": "2013-10-30",
+  "in_force": "2013-10-30",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=4581",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=4581",
+  "source_sha256": "08e4e726fa6d8b937830b13941fa969502cf0f13a0a77e01d81f388ee3d225fb",
+  "pdf_pages": 5,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2091
+  },
+  "first_law": null
+}
