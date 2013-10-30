@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-3405/13, din 30.10.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 4738,
+  "number": "2ra-3405/13",
+  "decision_date": "2013-10-30",
+  "decision_date_source_quote": "30 octombrie 2013",
+  "record_date": "2013-10-30",
+  "in_force": "2013-10-30",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=4738",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=4738",
+  "source_sha256": "1c65070b97192af0039f50b6a800fb80e4379d5bdd625413bf26870353db1d67",
+  "pdf_pages": 5,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2053
+  },
+  "first_law": null
+}
