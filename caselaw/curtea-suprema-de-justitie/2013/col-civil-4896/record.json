@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2rc-410/13, din 06.11.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 4896,
+  "number": "2rc-410/13",
+  "decision_date": "2013-11-06",
+  "decision_date_source_quote": "06 noiembrie 2013",
+  "record_date": "2013-11-06",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=4896",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=4896",
+  "source_sha256": "c75b314efb2ac05b16399b7de2c97f5a5ee7267074f7a4fb6fe49768a2dceffd",
+  "pdf_pages": 5,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2021
+  },
+  "first_law": null
+}
