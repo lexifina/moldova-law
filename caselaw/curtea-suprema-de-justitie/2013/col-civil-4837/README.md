@@ -1,0 +1,8 @@
+# Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2r-711/13, din 06.11.2013
+
+- Date: 2013-11-06
+- Court: Curtea Supremă de Justiție a Republicii Moldova
+- Database: Colegiul civil, comercial și de contencios administrativ (https://jurisprudenta.csj.md/db_col_civil.php)
+- Official PDF: https://jurisprudenta.csj.md/search_col_civil.php?id=4837
+- PDF SHA-256: `d5387182c1b79c804d2be3ad3d3b1131c4b9df33c04fba964cbe4282cf5abed0`
+- Text: the official PDF's text layer as published (anonymised as published).
