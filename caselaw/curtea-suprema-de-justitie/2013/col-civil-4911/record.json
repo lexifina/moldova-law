@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ds-96/13, din 06.11.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 4911,
+  "number": "2ds-96/13",
+  "decision_date": "2013-11-06",
+  "decision_date_source_quote": "06 noiembrie 2013",
+  "record_date": "2013-11-06",
+  "in_force": "2013-11-06",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=4911",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=4911",
+  "source_sha256": "4ce301dcf9dff4ab8f8557803dbbc203673fc5db073fbd330542540f72e2df56",
+  "pdf_pages": 4,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1424
+  },
+  "first_law": null
+}
