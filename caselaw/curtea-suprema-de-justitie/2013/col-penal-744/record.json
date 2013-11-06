@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1re-258/2013, din 06.11.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 744,
+  "number": "1re-258/2013",
+  "decision_date": "2013-11-06",
+  "decision_date_source_quote": "06 noiembrie 2013",
+  "record_date": "2013-11-06",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=744",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=744",
+  "source_sha256": "1dd80e637e1c230448f8fc2c8eb9b5d2ab8985d16042bd4c94b8d07d06ecbf3e",
+  "pdf_pages": 4,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1015
+  },
+  "first_law": null
+}
