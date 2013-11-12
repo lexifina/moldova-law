@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1 reab-17/2013, din 12.11.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 761,
+  "number": "1 reab-17/2013",
+  "decision_date": "2013-11-12",
+  "decision_date_source_quote": "12 noiembrie 2013",
+  "record_date": "2013-11-12",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=761",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=761",
+  "source_sha256": "be41c2f1f604468f8ab2d3dfd073b2abbba0578af88b745d86ad8ae29bb1ed84",
+  "pdf_pages": 2,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 756
+  },
+  "first_law": null
+}
