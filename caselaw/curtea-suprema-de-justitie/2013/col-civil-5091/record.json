@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 3rh-146/13, din 13.11.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 5091,
+  "number": "3rh-146/13",
+  "decision_date": "2013-11-13",
+  "decision_date_source_quote": "13 noiembrie 2013",
+  "record_date": "2013-11-13",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=5091",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=5091",
+  "source_sha256": "6a4e616d69e26f439456c2a10a5b717dcfeddd95134cebae529c64e919a87827",
+  "pdf_pages": 4,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1571
+  },
+  "first_law": null
+}
