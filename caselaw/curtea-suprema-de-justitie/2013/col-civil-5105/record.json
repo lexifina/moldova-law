@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 3r-342/13, din 13.11.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 5105,
+  "number": "3r-342/13",
+  "decision_date": "2013-11-13",
+  "decision_date_source_quote": "13 noiembrie 2013",
+  "record_date": "2013-11-13",
+  "in_force": "2013-11-13",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=5105",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=5105",
+  "source_sha256": "d55df35a85acd2a33c30b4664a50d2c1033baf4f1f0c890dc0a3d65832064b80",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1311
+  },
+  "first_law": null
+}
