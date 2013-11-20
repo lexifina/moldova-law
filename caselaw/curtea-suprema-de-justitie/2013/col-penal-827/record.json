@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1re-280/2013, din 20.11.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 827,
+  "number": "1re-280/2013",
+  "decision_date": "2013-11-20",
+  "decision_date_source_quote": "20 noiembrie 2013",
+  "record_date": "2013-11-20",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=827",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=827",
+  "source_sha256": "aa7b553e4b6181c407a5efc5925f7c67ad377e6cf19f3318fc53ea291630172d",
+  "pdf_pages": 4,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1208
+  },
+  "first_law": null
+}
