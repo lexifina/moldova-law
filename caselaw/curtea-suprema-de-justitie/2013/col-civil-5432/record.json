@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 3ra-1520/13, din 20.11.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 5432,
+  "number": "3ra-1520/13",
+  "decision_date": "2013-11-20",
+  "decision_date_source_quote": "20 noiembrie 2013",
+  "record_date": "2013-11-20",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=5432",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=5432",
+  "source_sha256": "e3dd85cba0f48402573dfd403848e120f98b6e3635898b95f963a9a661838f37",
+  "pdf_pages": 6,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2139
+  },
+  "first_law": null
+}
