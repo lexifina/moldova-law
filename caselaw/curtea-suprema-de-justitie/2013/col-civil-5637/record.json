@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2r-861/13, din 27.11.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 5637,
+  "number": "2r-861/13",
+  "decision_date": "2013-11-27",
+  "decision_date_source_quote": "27 noiembrie 2013",
+  "record_date": "2013-11-27",
+  "in_force": "2013-11-27",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=5637",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=5637",
+  "source_sha256": "0f76ef14aeebfa6c0b196b631f1ed9461510dc40b2cd5bfd34e5464951f64d41",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1230
+  },
+  "first_law": null
+}
