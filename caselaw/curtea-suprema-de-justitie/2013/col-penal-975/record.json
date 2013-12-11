@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1 ra-1193/2013, din 11.12.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 975,
+  "number": "1 ra-1193/2013",
+  "decision_date": "2013-12-11",
+  "decision_date_source_quote": "11 decembrie 2013",
+  "record_date": "2013-12-11",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=975",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=975",
+  "source_sha256": "90b5ebccdedc2bbccf4b411828ac46f633bdc0bcb801e29ef0c41278b0a526c8",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 894
+  },
+  "first_law": null
+}
