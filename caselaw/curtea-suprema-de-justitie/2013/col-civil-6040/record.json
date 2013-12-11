@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-4009/13, din 11.12.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 6040,
+  "number": "2ra-4009/13",
+  "decision_date": "2013-12-11",
+  "decision_date_source_quote": "11 decembrie 2013",
+  "record_date": "2013-12-11",
+  "in_force": "2013-12-11",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=6040",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=6040",
+  "source_sha256": "75a2ac65d8779f8cf12c826894fe08acdc859b15afb55ae98e29a6fb5ca9fde4",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1294
+  },
+  "first_law": null
+}
