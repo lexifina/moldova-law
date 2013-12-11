@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-3711/13, din 11.12.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 6041,
+  "number": "2ra-3711/13",
+  "decision_date": "2013-12-11",
+  "decision_date_source_quote": "11 decembrie 2013",
+  "record_date": "2013-12-11",
+  "in_force": "2013-12-11",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=6041",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=6041",
+  "source_sha256": "8da9d4212410feca56e2c4509f028fb336c12ac0af955a9f65408f7c3daa781a",
+  "pdf_pages": 10,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 4738
+  },
+  "first_law": null
+}
