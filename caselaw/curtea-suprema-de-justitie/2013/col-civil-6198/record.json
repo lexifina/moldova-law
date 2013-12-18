@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2r-1003/13, din 18.12.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 6198,
+  "number": "2r-1003/13",
+  "decision_date": "2013-12-18",
+  "decision_date_source_quote": "18 decembrie 2013",
+  "record_date": "2013-12-18",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=6198",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=6198",
+  "source_sha256": "4f76129bd1fc6c201713664e8f088ec8679dbd8b047099b6cb093858baf42c92",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1082
+  },
+  "first_law": null
+}
