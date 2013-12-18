@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2rc-469/13, din 18.12.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 6113,
+  "number": "2rc-469/13",
+  "decision_date": "2013-12-18",
+  "decision_date_source_quote": "18  decembrie    2013",
+  "record_date": "2013-12-18",
+  "in_force": "2013-12-18",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=6113",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=6113",
+  "source_sha256": "1de3d0de3af801e7c1a9d81eacc8a20105e930732ce5e6f7e97c34a1e655353e",
+  "pdf_pages": 11,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 4849
+  },
+  "first_law": null
+}
