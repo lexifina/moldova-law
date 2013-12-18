@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-1245/2013, din 18.12.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 1025,
+  "number": "1ra-1245/2013",
+  "decision_date": "2013-12-18",
+  "decision_date_source_quote": "18 decembrie 2013",
+  "record_date": "2013-12-18",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=1025",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=1025",
+  "source_sha256": "fe6b9d58b5794ef21f1ab0f0ec5ee79f2dcb61fa73794d42745e20842534adf5",
+  "pdf_pages": 7,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2742
+  },
+  "first_law": null
+}
