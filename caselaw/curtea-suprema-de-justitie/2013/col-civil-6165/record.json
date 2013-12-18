@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 3ra-1711/13, din 18.12.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 6165,
+  "number": "3ra-1711/13",
+  "decision_date": "2013-12-18",
+  "decision_date_source_quote": "18 decembrie 2013",
+  "record_date": "2013-12-18",
+  "in_force": "2013-12-18",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=6165",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=6165",
+  "source_sha256": "0dd304714063919656215627db47e60168135156bb06c0c96aad6ad619107a62",
+  "pdf_pages": 4,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1767
+  },
+  "first_law": null
+}
