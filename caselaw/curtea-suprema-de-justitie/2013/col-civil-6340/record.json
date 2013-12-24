@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2rc-535/13, din 24.12.2013",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 6340,
+  "number": "2rc-535/13",
+  "decision_date": "2013-12-24",
+  "decision_date_source_quote": "24 decembrie 2013",
+  "record_date": "2013-12-24",
+  "in_force": "2013-12-24",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=6340",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=6340",
+  "source_sha256": "1cc31bc03d9b1b141745e79aa6a3dc80e8ab639efd2b9ada51f50a20bcc57cb9",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1149
+  },
+  "first_law": null
+}
