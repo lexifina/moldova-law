@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-180/14, din 15.01.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 6519,
+  "number": "2ra-180/14",
+  "decision_date": "2014-01-15",
+  "decision_date_source_quote": "15 ianuarie 2014",
+  "record_date": "2014-01-15",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=6519",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=6519",
+  "source_sha256": "4bc6dd2fe6c92441cb488850d1b11fbecbbe6c9e502082ad69d2f09e02588cdd",
+  "pdf_pages": 7,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3294
+  },
+  "first_law": null
+}
