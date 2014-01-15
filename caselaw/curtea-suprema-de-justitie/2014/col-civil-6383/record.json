@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-43/14, din 15.01.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 6383,
+  "number": "2ra-43/14",
+  "decision_date": "2014-01-15",
+  "decision_date_source_quote": "15 ianuarie 2014",
+  "record_date": "2014-01-15",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=6383",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=6383",
+  "source_sha256": "ad26260b5a553eeac6918f78089ab041c32e955a7246ae2d7b2e51f9a04a86c6",
+  "pdf_pages": 5,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2238
+  },
+  "first_law": null
+}
