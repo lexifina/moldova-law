@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 3r-20/14, din 12.02.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 7336,
+  "number": "3r-20/14",
+  "decision_date": "2014-02-12",
+  "decision_date_source_quote": "12 februarie 2014",
+  "record_date": "2014-02-12",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=7336",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=7336",
+  "source_sha256": "7c8ccd8bae65d9a1c9eda6df1aeb061cab23731f476ffe48d2970cc4079730bf",
+  "pdf_pages": 4,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1307
+  },
+  "first_law": null
+}
