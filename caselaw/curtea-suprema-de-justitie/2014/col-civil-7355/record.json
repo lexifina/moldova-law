@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2rh-55/14, din 12.02.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 7355,
+  "number": "2rh-55/14",
+  "decision_date": "2014-02-12",
+  "decision_date_source_quote": "12 februarie 2014",
+  "record_date": "2014-02-12",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=7355",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=7355",
+  "source_sha256": "37cbd1e9f3e7ccb6f4163baa3713869ba3aa4231472df3ab4c4c58d0595d8919",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1196
+  },
+  "first_law": null
+}
