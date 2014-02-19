@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-348/14, din 19.02.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 1612,
+  "number": "1ra-348/14",
+  "decision_date": "2014-02-19",
+  "decision_date_source_quote": "19 februarie 2014",
+  "record_date": "2014-02-19",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=1612",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=1612",
+  "source_sha256": "18ab53ee292012e3559380dec651010112cae57fd27367e7ea3df51e4b33b207",
+  "pdf_pages": 21,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 10031
+  },
+  "first_law": null
+}
