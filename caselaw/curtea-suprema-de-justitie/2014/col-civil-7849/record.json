@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-765/14, din 26.02.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 7849,
+  "number": "2ra-765/14",
+  "decision_date": "2014-02-26",
+  "decision_date_source_quote": "26 februarie  2014",
+  "record_date": "2014-02-26",
+  "in_force": "2014-02-26",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=7849",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=7849",
+  "source_sha256": "73d0d6f4557ad47ec8f35151e397f828c37922df38b5bb4a53144cc5c8df9951",
+  "pdf_pages": 5,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1998
+  },
+  "first_law": null
+}
