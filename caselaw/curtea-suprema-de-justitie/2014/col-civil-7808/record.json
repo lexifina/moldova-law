@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-607/14, din 26.02.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 7808,
+  "number": "2ra-607/14",
+  "decision_date": "2014-02-26",
+  "decision_date_source_quote": "26 februarie 2014",
+  "record_date": "2014-02-26",
+  "in_force": "2014-02-26",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=7808",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=7808",
+  "source_sha256": "643cf3845c37dd40c9add7ef698ed616a6971b415cf75b6b631803c7a7a294ef",
+  "pdf_pages": 8,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3069
+  },
+  "first_law": null
+}
