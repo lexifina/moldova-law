@@ -1,0 +1,8 @@
+# Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-808/14, din 05.03.2014
+
+- Date: 2014-03-05
+- Court: Curtea Supremă de Justiție a Republicii Moldova
+- Database: Colegiul civil, comercial și de contencios administrativ (https://jurisprudenta.csj.md/db_col_civil.php)
+- Official PDF: https://jurisprudenta.csj.md/search_col_civil.php?id=8003
+- PDF SHA-256: `b18a250b21bc3a1c476fe2fff920ef2ebf32d5a06470956d24507c355e1f3396`
+- Text: the official PDF's text layer as published (anonymised as published).
