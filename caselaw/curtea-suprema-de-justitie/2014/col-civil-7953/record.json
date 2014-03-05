@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-92/14, din 05.03.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 7953,
+  "number": "2ra-92/14",
+  "decision_date": "2014-03-05",
+  "decision_date_source_quote": "05 martie 2014",
+  "record_date": "2014-03-05",
+  "in_force": "2014-03-05",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=7953",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=7953",
+  "source_sha256": "33bd0cb9c9f229b1705e4bf0ecab349788ef1483f53aa7b0392947579ee27821",
+  "pdf_pages": 9,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3170
+  },
+  "first_law": null
+}
