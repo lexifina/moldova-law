@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 3ra-249/14, din 12.03.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 8220,
+  "number": "3ra-249/14",
+  "decision_date": "2014-03-12",
+  "decision_date_source_quote": "12 martie 2014",
+  "record_date": "2014-03-12",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=8220",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=8220",
+  "source_sha256": "0411c371b75af40bfe46f0ab17db8f449f4833d548f0034dca26b2fb2fa90180",
+  "pdf_pages": 7,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3410
+  },
+  "first_law": null
+}
