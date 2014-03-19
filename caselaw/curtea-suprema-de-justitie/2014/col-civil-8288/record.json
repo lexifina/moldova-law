@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2r-328/14, din 19.03.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 8288,
+  "number": "2r-328/14",
+  "decision_date": "2014-03-19",
+  "decision_date_source_quote": "19 martie 2014",
+  "record_date": "2014-03-19",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=8288",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=8288",
+  "source_sha256": "9fe14b82f6f0ca90b55723b94b4521a3f5cd6d85b8914ef7bba5c576c576fff3",
+  "pdf_pages": 4,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1389
+  },
+  "first_law": null
+}
