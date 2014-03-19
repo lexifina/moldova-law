@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-608/14, din 19.03.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 8425,
+  "number": "2ra-608/14",
+  "decision_date": "2014-03-19",
+  "decision_date_source_quote": "19 martie 2014",
+  "record_date": "2014-03-19",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=8425",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=8425",
+  "source_sha256": "d287f7080115faca45019de9f79cf158625bf70030399e8c4d247c947ee3f9e4",
+  "pdf_pages": 10,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 4575
+  },
+  "first_law": null
+}
