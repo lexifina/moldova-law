@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-771/14, din 19.03.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 8423,
+  "number": "2ra-771/14",
+  "decision_date": "2014-03-19",
+  "decision_date_source_quote": "19 martie 2014",
+  "record_date": "2014-03-19",
+  "in_force": "2014-03-19",
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=8423",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=8423",
+  "source_sha256": "e8050518769ac5077e41e5d8144834d46a0e12c2f4b75a6759b3576e54968631",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "official-pdf-text-layer",
+  "privacy_basis": null,
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1221
+  },
+  "first_law": null
+}
