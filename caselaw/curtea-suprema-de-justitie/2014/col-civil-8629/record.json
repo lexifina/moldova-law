@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul civil, comercial și de contencios administrativ), nr. 2ra-685/14, din 26.03.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_civil",
+  "database_label": "Colegiul civil, comercial și de contencios administrativ",
+  "source_id": 8629,
+  "number": "2ra-685/14",
+  "decision_date": "2014-03-26",
+  "decision_date_source_quote": "26 martie 2014",
+  "record_date": "2014-03-26",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_civil.php?id=8629",
+  "listing": "https://jurisprudenta.csj.md/db_col_civil.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_civil.php?id=8629",
+  "source_sha256": "e5dbf35c7a0ab878656a1d53bf25030db4f8cc586e7658e62dfe7984900ca99e",
+  "pdf_pages": 6,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "text contains an unmasked personal identifier, birth date or address",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2839
+  },
+  "first_law": null
+}
