@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-485/2014, din 01.04.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 1971,
+  "number": "1ra-485/2014",
+  "decision_date": "2014-04-01",
+  "decision_date_source_quote": "01 aprilie 2014",
+  "record_date": "2014-04-01",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=1971",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=1971",
+  "source_sha256": "45e00eef460c8d9f681be07d94e8a617188f2784e1e2f39da6b4270687915946",
+  "pdf_pages": 4,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1822
+  },
+  "first_law": null
+}
