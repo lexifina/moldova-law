@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-754/2014, din 16.04.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 1881,
+  "number": "1ra-754/2014",
+  "decision_date": "2014-04-16",
+  "decision_date_source_quote": "16 aprilie 2014",
+  "record_date": "2014-04-16",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=1881",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=1881",
+  "source_sha256": "0809765a8bbb88b898b95041709914a3e556a8336487f352137eb0e10542e915",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1540
+  },
+  "first_law": null
+}
