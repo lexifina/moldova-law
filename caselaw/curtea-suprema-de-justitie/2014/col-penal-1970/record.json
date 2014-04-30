@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1re-127/2014, din 30.04.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 1970,
+  "number": "1re-127/2014",
+  "decision_date": "2014-04-30",
+  "decision_date_source_quote": "30 aprilie 2014",
+  "record_date": "2014-04-30",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=1970",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=1970",
+  "source_sha256": "f97635a1e8651ab19cc93dc188d7aa6fcbff319d13fd23fc9c93b85447af6a3b",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1188
+  },
+  "first_law": null
+}
