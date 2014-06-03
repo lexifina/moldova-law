@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ac-47/14, din 03.06.2014",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 2169,
+  "number": "1ac-47/14",
+  "decision_date": "2014-06-03",
+  "decision_date_source_quote": "03 iunie 2014",
+  "record_date": "2014-06-03",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=2169",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=2169",
+  "source_sha256": "f927bc3ca12113bcae60c92461179494384ee1926af7885356dfb9544462530b",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 849
+  },
+  "first_law": null
+}
