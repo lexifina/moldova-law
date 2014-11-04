@@ -61,5 +61,42 @@
     "LP399-XV din 16.10.03, MO221/31.10.03 art.860",
     "HCC2 din 19.02.04, MO39-41/05.03.04 art.9"
   ],
-  "note": "Consolidated text of the old State Register of Legal Acts (lex.justice.md, Ministry of Justice), read from the Internet Archive copy named in source. lex.justice.md was replaced by legis.md in 2019 and its last updates date from early 2019; later amendments are not in this record. The register's notes in square brackets are part of its text. Images (the state emblem) are not reproduced."
+  "note": "Consolidated text of the old State Register of Legal Acts (lex.justice.md, Ministry of Justice), read from the Internet Archive copy named in source. lex.justice.md was replaced by legis.md in 2019 and its last updates date from early 2019; later amendments are not in this record. The register's notes in square brackets are part of its text. Images (the state emblem) are not reproduced. The register shows the code's body as five Word files, one per title (TL_I..TL_V_225.doc, linked from the register page as captured on 2019-05-04; the same files, byte for byte, were archived 2014-2023); their text (converted with antiword) stands in place of the page's title list, between \"Parlamentul adoptă prezentul cod.\" and the signature. The newest amending act they cite is LP55 din 12.06.14, MO174-177/04.11.14.",
+  "text_files": [
+    {
+      "title": "I",
+      "register_url": "http://lex.justice.md/UserFiles/File/2013/mo83-90md/TL_I_225.doc",
+      "source": "https://web.archive.org/web/20140916151906id_/http://lex.justice.md/UserFiles/File/2013/mo83-90md/TL_I_225.doc",
+      "capture_day": "2014-09-16",
+      "source_sha256": "463d913ca785da2a6bd87e0a39a3658ad6986391d4642219f330deaebb4258fa"
+    },
+    {
+      "title": "II",
+      "register_url": "http://lex.justice.md/UserFiles/File/2013/mo83-90md/TL_II_225.doc",
+      "source": "https://web.archive.org/web/20140916132600id_/http://lex.justice.md/UserFiles/File/2013/mo83-90md/TL_II_225.doc",
+      "capture_day": "2014-09-16",
+      "source_sha256": "5ec39514e531f33f703b813c8fbd0cce61bcee3dd456b1610ad1c35b54c1c8de"
+    },
+    {
+      "title": "III",
+      "register_url": "http://lex.justice.md/UserFiles/File/2014/mo174-177md/TL_III_225.doc",
+      "source": "https://web.archive.org/web/20160510074521id_/http://lex.justice.md/UserFiles/File/2014/mo174-177md/TL_III_225.doc",
+      "capture_day": "2016-05-10",
+      "source_sha256": "087ad41c7865877ee091f0ccdde161452a44b392e25b51c472e1b28fdd0a9f38"
+    },
+    {
+      "title": "IV",
+      "register_url": "http://lex.justice.md/UserFiles/File/2013/mo83-90md/TL_IV_225.doc",
+      "source": "https://web.archive.org/web/20140916153543id_/http://lex.justice.md/UserFiles/File/2013/mo83-90md/TL_IV_225.doc",
+      "capture_day": "2014-09-16",
+      "source_sha256": "7e0fb88f80e303e1603104ca33f685a0e733e78b60c325571fcf592aead3c127"
+    },
+    {
+      "title": "V",
+      "register_url": "http://lex.justice.md/UserFiles/File/2013/mo83-90md/TL_%20V_225.doc",
+      "source": "https://web.archive.org/web/20140916132419id_/http://lex.justice.md/UserFiles/File/2013/mo83-90md/TL_%20V_225.doc",
+      "capture_day": "2014-09-16",
+      "source_sha256": "e15ef3554bcf3d80cbc26d6fe9a93fc50fcc77fd4a86b2aa1c37cab450b3049f"
+    }
+  ]
 }
