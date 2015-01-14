@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-1765/2014, din 14.01.2015",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 3666,
+  "number": "1ra-1765/2014",
+  "decision_date": "2015-01-14",
+  "decision_date_source_quote": "14 ianuarie 2015",
+  "record_date": "2015-01-14",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=3666",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=3666",
+  "source_sha256": "f9fa54a91e15cab81f8cbcc7a71b9f6c5ab01ffcd5b1b67642b5188f9d9bd558",
+  "pdf_pages": 6,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2714
+  },
+  "first_law": null
+}
