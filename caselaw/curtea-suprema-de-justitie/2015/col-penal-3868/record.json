@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-3/2015, din 17.02.2015",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 3868,
+  "number": "1ra-3/2015",
+  "decision_date": "2015-02-17",
+  "decision_date_source_quote": "17 februarie 2015",
+  "record_date": "2015-02-17",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=3868",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=3868",
+  "source_sha256": "084778236dd493d62ab4e659190b3f4a9a8427d9f47a91f4e95bab227bb00ca8",
+  "pdf_pages": 145,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 106447
+  },
+  "first_law": null
+}
