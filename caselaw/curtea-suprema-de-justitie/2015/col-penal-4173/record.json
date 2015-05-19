@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1cs-71/2015, din 19.05.2015",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 4173,
+  "number": "1cs-71/2015",
+  "decision_date": "2015-05-19",
+  "decision_date_source_quote": "19 mai 2015",
+  "record_date": "2015-05-19",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=4173",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=4173",
+  "source_sha256": "eb03da9e85e9d5c69a97b2827dd4ec52bfe6c452fe361216c8afdb7b12c6f2a9",
+  "pdf_pages": 2,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 469
+  },
+  "first_law": null
+}
