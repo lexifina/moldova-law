@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1reab-32/2015, din 26.05.2015",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 4195,
+  "number": "1reab-32/2015",
+  "decision_date": "2015-05-26",
+  "decision_date_source_quote": "26 mai 2015",
+  "record_date": "2015-05-26",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=4195",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=4195",
+  "source_sha256": "3e838f66c1f6bc03a29b152d37a9efd96f81b396a6905e7778ad7ba813102cd4",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 985
+  },
+  "first_law": null
+}
