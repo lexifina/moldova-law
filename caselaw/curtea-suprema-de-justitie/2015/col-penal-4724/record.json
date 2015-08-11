@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-1036/2015, din 11.08.2015",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 4724,
+  "number": "1ra-1036/2015",
+  "decision_date": "2015-08-11",
+  "decision_date_source_quote": "11 august  2015",
+  "record_date": "2015-08-11",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=4724",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=4724",
+  "source_sha256": "7f602d32a2d52428a4ae3e36c85c729ee826a990eb31783fc8792cb4e97d9645",
+  "pdf_pages": 26,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 11119
+  },
+  "first_law": null
+}
