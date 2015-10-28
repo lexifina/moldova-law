@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-1002/2015, din 28.10.2015",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 5012,
+  "number": "1ra-1002/2015",
+  "decision_date": "2015-10-28",
+  "decision_date_source_quote": "28 octombrie 2015",
+  "record_date": "2015-10-28",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=5012",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=5012",
+  "source_sha256": "20f35e928bb5a73f2c22e6172cc4b745d4a39b1198c2b5ff87f35fffa5d9a216",
+  "pdf_pages": 7,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3166
+  },
+  "first_law": null
+}
