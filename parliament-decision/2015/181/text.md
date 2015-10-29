@@ -1,0 +1,27 @@
+# Hotărârea Parlamentului nr. 181 din 29.10.2015 privind exprimarea votului de neîncredere Guvernului
+
+HOTĂRÎRE privind exprimarea votului de neîncredere Guvernului
+
+În temeiul art. 106 din Constituția Republicii Moldova, al art. 116–118 din Regulamentul Parlamentului și al art. 7 din Legea cu privire la Guvern, Parlamentul adoptă prezenta hotărîre.
+
+Art. 1. – (1) Se adoptă moțiunea de cenzură,
+
+exprimîndu-se vot de neîncredere Guvernului.
+
+(2) Moțiunea de cenzură asupra activității Guvernului se anexează.
+
+Art. 2. – Prezenta hotărîre intră în vigoare la data adoptării. Andrian CANDU Anexă la Hotărîrea Parlamentului nr. 181 din 29 octombrie 2015
+
+Moţiune de cenzură asupra activităţii Guvernului
+
+Subsemnaţii, deputaţi în Parlamentul Republicii Moldova, în conformitate cu art. 106 din Constituţia Republicii Moldova, art. 112-118 din Capitolul 8 al Regulamentului Parlamentului Republicii Moldova, înaintăm moţiunea de cenzură asupra activităţii Guvernului, în legătură cu existența suspiciunilor de corupție a Prim-ministrului, domnul Valeriu Streleț. Motivarea Constituția Republicii Moldova statuează că Guvernul asigură realizarea politicii interne şi externe a statului şi exercită conducerea generală a administraţiei publice. În acest sens, Guvernul reprezintă asigurarea realizării liniilor politice interne și externe ale ţării, încorporate în programul de guvernare acceptat de Parlament, ceea ce înseamnă iniţierea de proiecte legislative, adoptarea de hotărâri pentru aplicarea acestora, vegherea ca toate autorităţile administraţiei publice să acţioneze cu operativitate și profesionalism în respectarea Constituţiei și a legii. În pofida celor enunțate activitatea Executivului și a conducătorului acestuia sunt orientate în sfera ilegalității. În fapt, la data de 15 octombrie 2015 Parlamentul Republicii Moldova a ridicat imunitatea parlamentară deputatului Filat Vladimir, membru al fracțiunii PLDM. De la această dată Prim-ministrul, Valeriu Streleț, care în virtutea funcției deținute are obligațiunea constituțională de a conduce Guvernul şi a coordona activitatea membrilor acestuia, s-a detașat de la aceste imperative și s-a transformat în apărătorul acestei persoane, neglijînd totalmente atribuțiile guvernamentale și statale. Prim-ministrul este exponentul unei din puterile supreme în stat, care în activitatea trebuie să țină cont de faptul că Republica Moldova este un stat de drept, democratic, în care demnitatea omului, drepturile şi libertăţile lui, libera dezvoltare a personalităţii umane, dreptatea şi pluralismul politic reprezintă valori supreme şi sînt garantate prin lege. Totodată, la data 23 septembrie 2015 domnului Valeriu Streleț prin demers i-a fost solicitat să inițieze, în mod urgent, procedura de demitere a directorului Centrului Național Anticorupție, prin înaintarea propunerii Șefului Statului. Însă acesta a refuzat să dea curs solicitării, motivîndu-și inacțiunea prin lipsa de competență legală. Și o cu totul altă abordare a avut-o în cazul cînd interesele personale au dictat-o, solicitînd domnului Nicolae Timofti, Președintele Republicii Moldova demiterea directorului CNA. Astfel, faptele domnului Streleț pot fi calificate drept abuz de putere.
+
+Mai mult, prin acțiunile Prim-ministrului, Guvernul Republicii Moldova se poziționează în fruntea unor scandaluri de corupţie. În primul rînd este vorba de implicarea domnului Streleț în facilitarea activității unor agenți economici, precum „Caravita” SRL și „Bioprotect” SRL. Aceste companii au afiliere directă (de exemplu, în calitate de fondator) cu persoana de demnitate publică precitată. Prin aceste companii, în opinia mai multor experți, au fost spălați sume enorme de bani, care au fost sustrași din „Banca de Economii” SA. Astfel, Prim-ministrul este implicat în scheme criminale şi coruptibile, care prejudiciază bugetul și averea statului, sărăcesc poporul şi constituie o ameninţare directă în adresa cetăţenilor Republicii Moldova. Evenimentele petrecute în ultimul timp (actele de corupţie și alte acte conexe corupției) denotă în mod evident că în privința domnului Streleț există suspiciuni de corupție. În aceste circumstanţe, Prim-ministrul, domnul Valeriu Streleț, și, respectiv, întreg Guvernul au pierdut dreptul de a realiza politica internă şi externă ale statului şi de a exercita conducerea generală a administraţiei publice. În aceste condiţii Guvernul Republicii Moldova urmează a fi demis prin exprimarea votului de neîncredere de către Parlament. Dispozitivul Avînd în vedere cele menţionate mai sus, în baza prevederilor Constituţiei Republicii Moldova şi altor acte legislative în vigoare, prin prezenta moţiune de cenzură exprimăm retragerea încrederii acordate Guvernului la investitură. Deputaţii în Parlamentul Republicii Moldova: VORONIN Vladimir DODON Igor VITIUC Vladimir REŞETNICOV Artur IVANOV Violeta VREMEA Igor GORILĂ Anatolie STATI Sergiu MÎNDRU Victor REIDMAN Oleg ŞUPAC Inna BANNICOV Alexandr GUDUMAC Elena PORCESCU Petru MIHALACHE Corneliu BALMOȘ Galina POSTOICO Maria BODNARENCO Elena
+
+DOMENTI Oxana ZAGORODNÎI Anatolie GOLOVIN Boris BATRÎNCEA Vlad NESTEROVSCHI Alexandr LABUNEȚ Anatolie MITRIUC Ghenadi LIPSKII Oleg HRENOVA Elena ODNOSTALCO Vladimir LEBEDINSCHI Adrian ȚÎRDEA Bogdat SOROCEAN Victor
+
+MUDREAC Radu DOLINȚĂ Alla RADVAN Marina ȚURCAN Vladimir FURCULIȚĂ Corneliu NOVAC Grigore SAVVA Oleg BOLEA Vasile GOLOVATIUC Vladimir NEGUȚA Andrei SMIRNOV Eduard
+
+PREŞEDINTELE PARLAMENTULUI
+
+Nr. 181. Chișinău, 29 octombrie 2015.
