@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-1198/2015, din 08.12.2015",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 5413,
+  "number": "1ra-1198/2015",
+  "decision_date": "2015-12-08",
+  "decision_date_source_quote": "08 decembrie 2015",
+  "record_date": "2015-12-08",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=5413",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=5413",
+  "source_sha256": "013be76fa29fe7450c93dbac2eb6fb8a10ad44a3d1e0eccc7f38beca0cf65eab",
+  "pdf_pages": 7,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2452
+  },
+  "first_law": null
+}
