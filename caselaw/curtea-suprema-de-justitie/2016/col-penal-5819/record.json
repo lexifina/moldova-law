@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-327/2016, din 02.03.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 5819,
+  "number": "1ra-327/2016",
+  "decision_date": "2016-03-02",
+  "decision_date_source_quote": "02 martie 2016",
+  "record_date": "2016-03-02",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=5819",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=5819",
+  "source_sha256": "20d1cc8c2831caf697f8f26eea91c78953936f20efe15b31397a8414b6c181b0",
+  "pdf_pages": 7,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3112
+  },
+  "first_law": null
+}
