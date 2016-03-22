@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1cc-8/16, din 22.03.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 5801,
+  "number": "1cc-8/16",
+  "decision_date": "2016-03-22",
+  "decision_date_source_quote": "22 martie 2016",
+  "record_date": "2016-03-22",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=5801",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=5801",
+  "source_sha256": "bf3f2d8615d7ced79024e9a31f0ff16052fc022e2bf5ea95fbd92bb5e86c3f8f",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1140
+  },
+  "first_law": null
+}
