@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1r-arest-5/2016, din 07.04.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 5948,
+  "number": "1r-arest-5/2016",
+  "decision_date": "2016-04-07",
+  "decision_date_source_quote": "07 aprilie 2016",
+  "record_date": "2016-04-07",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=5948",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=5948",
+  "source_sha256": "67c3c7b7182f6502d2bdc9e05c995b1aeca20ad192261717feaa6c663666f266",
+  "pdf_pages": 5,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1524
+  },
+  "first_law": null
+}
