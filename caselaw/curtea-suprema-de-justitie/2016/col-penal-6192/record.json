@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-670/16, din 12.04.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 6192,
+  "number": "1ra-670/16",
+  "decision_date": "2016-04-12",
+  "decision_date_source_quote": "12 aprilie 2016",
+  "record_date": "2016-04-12",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=6192",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=6192",
+  "source_sha256": "fd3d49438fa4d884cb3fa10bcc31f7c73f24950e8f38d1e0aed3e2da4f5990cb",
+  "pdf_pages": 23,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 10217
+  },
+  "first_law": null
+}
