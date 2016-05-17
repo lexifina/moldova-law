@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-945/16, din 17.05.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 6441,
+  "number": "1ra-945/16",
+  "decision_date": "2016-05-17",
+  "decision_date_source_quote": "17 mai 2016",
+  "record_date": "2016-05-17",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=6441",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=6441",
+  "source_sha256": "fc775c268c34594b5ca64387c3e0d6fc6b029227c929c933a9d0d7408a5758e9",
+  "pdf_pages": 23,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 9828
+  },
+  "first_law": null
+}
