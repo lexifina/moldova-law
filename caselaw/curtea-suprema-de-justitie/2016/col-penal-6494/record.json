@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-1089/16, din 25.05.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 6494,
+  "number": "1ra-1089/16",
+  "decision_date": "2016-05-25",
+  "decision_date_source_quote": "25 mai 2016",
+  "record_date": "2016-05-25",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=6494",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=6494",
+  "source_sha256": "184e9c7ce2060805d3bca731b54105a3248ab8b5fb78c94345fb7a1b705b552c",
+  "pdf_pages": 7,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3759
+  },
+  "first_law": null
+}
