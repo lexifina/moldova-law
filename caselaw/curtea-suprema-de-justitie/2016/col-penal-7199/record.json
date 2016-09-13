@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-542/2016, din 13.09.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 7199,
+  "number": "1ra-542/2016",
+  "decision_date": "2016-09-13",
+  "decision_date_source_quote": "13 septembrie 2016",
+  "record_date": "2016-09-13",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=7199",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=7199",
+  "source_sha256": "6bc53b830c67f18f6764e49788dda1e4eea6a2dd40944a9c7323b2a9a3ef51ee",
+  "pdf_pages": 10,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 4994
+  },
+  "first_law": null
+}
