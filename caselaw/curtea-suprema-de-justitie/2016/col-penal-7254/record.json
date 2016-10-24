@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1cs-212/16, din 24.10.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 7254,
+  "number": "1cs-212/16",
+  "decision_date": "2016-10-24",
+  "decision_date_source_quote": "24 octombrie 2016",
+  "record_date": "2016-10-24",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=7254",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=7254",
+  "source_sha256": "9e12dd89aee9d251a8f0141cd611bcdd03fe3e5542b3e81f3ad1fc9a13b04306",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 869
+  },
+  "first_law": null
+}
