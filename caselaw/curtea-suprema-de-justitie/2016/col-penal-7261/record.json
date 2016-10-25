@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ac-49/2016, din 25.10.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 7261,
+  "number": "1ac-49/2016",
+  "decision_date": "2016-10-25",
+  "decision_date_source_quote": "25 octombrie 2016",
+  "record_date": "2016-10-25",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=7261",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=7261",
+  "source_sha256": "e220aa638a0f3b07c2edb6643c4045d9d1b7aa78a6b20ffed6d1579a3158cd01",
+  "pdf_pages": 2,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 820
+  },
+  "first_law": null
+}
