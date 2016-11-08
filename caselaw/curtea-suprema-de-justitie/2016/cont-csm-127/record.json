@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal (contestații CSM)), nr. 3d-4/16, din 08.11.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "cont_csm",
+  "database_label": "Colegiul penal (contestații CSM)",
+  "source_id": 127,
+  "number": "3d-4/16",
+  "decision_date": "2016-11-08",
+  "decision_date_source_quote": "08 noiembrie 2016",
+  "record_date": "2016-11-08",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_cont_csm.php?id=127",
+  "listing": "https://jurisprudenta.csj.md/db_cont_csm.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_cont_csm.php?id=127",
+  "source_sha256": "d79c0471209805c92478e499afa4a0517eeb1705b072401a74a031aeb1c85a9c",
+  "pdf_pages": 1,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 221
+  },
+  "first_law": null
+}
