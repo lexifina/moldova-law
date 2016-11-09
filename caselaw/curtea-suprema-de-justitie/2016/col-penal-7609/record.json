@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-1670/2016, din 09.11.2016",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 7609,
+  "number": "1ra-1670/2016",
+  "decision_date": "2016-11-09",
+  "decision_date_source_quote": "09 noiembrie 2016",
+  "record_date": "2016-11-09",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=7609",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=7609",
+  "source_sha256": "52388024b3b757a0f17200217e38cc568a426cf4be6a39da99933a1efdc19fab",
+  "pdf_pages": 5,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2019
+  },
+  "first_law": null
+}
