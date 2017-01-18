@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-141/2017, din 18.01.2017",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 7903,
+  "number": "1ra-141/2017",
+  "decision_date": "2017-01-18",
+  "decision_date_source_quote": "18 ianuarie 2017",
+  "record_date": "2017-01-18",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=7903",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=7903",
+  "source_sha256": "0875b12ee3ae863b2ffa854e21679d6fe33be4f5a86b0c8835a0234c8a0dd3ca",
+  "pdf_pages": 7,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3300
+  },
+  "first_law": null
+}
