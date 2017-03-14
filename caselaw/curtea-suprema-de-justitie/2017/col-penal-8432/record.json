@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-40/2017, din 14.03.2017",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 8432,
+  "number": "1ra-40/2017",
+  "decision_date": "2017-03-14",
+  "decision_date_source_quote": "14 martie 2017",
+  "record_date": "2017-03-14",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=8432",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=8432",
+  "source_sha256": "203efd2491fd6e8e4164a812414c9402ce6789fce716d19e295e3aabf05f9228",
+  "pdf_pages": 18,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 8059
+  },
+  "first_law": null
+}
