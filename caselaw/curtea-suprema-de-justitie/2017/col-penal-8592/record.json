@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 4-1re-6/2017, din 21.03.2017",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 8592,
+  "number": "4-1re-6/2017",
+  "decision_date": "2017-03-21",
+  "decision_date_source_quote": "21 martie 2017",
+  "record_date": "2017-03-21",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=8592",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=8592",
+  "source_sha256": "3883e0fad281717b8457aa4b1c093624ed28f16b104626d067f907ef229cb7be",
+  "pdf_pages": 29,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 13487
+  },
+  "first_law": null
+}
