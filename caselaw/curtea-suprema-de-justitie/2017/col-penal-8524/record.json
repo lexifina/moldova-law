@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-639/2017, din 29.03.2017",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 8524,
+  "number": "1ra-639/2017",
+  "decision_date": "2017-03-29",
+  "decision_date_source_quote": "29 martie 2017",
+  "record_date": "2017-03-29",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=8524",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=8524",
+  "source_sha256": "44b8180eabe8417fc50bb41d4dfe5b7b51e9f489642e561e16fe01b2651fdef0",
+  "pdf_pages": 17,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 6844
+  },
+  "first_law": null
+}
