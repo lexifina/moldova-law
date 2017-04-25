@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1reab-28/17, din 25.04.2017",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 8515,
+  "number": "1reab-28/17",
+  "decision_date": "2017-04-25",
+  "decision_date_source_quote": "25 aprilie 2017",
+  "record_date": "2017-04-25",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=8515",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=8515",
+  "source_sha256": "d8ba5c95c09a96dcee0ee8f5f5843696cd6e2e7edefd51fe32c69860b805a668",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 952
+  },
+  "first_law": null
+}
