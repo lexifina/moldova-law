@@ -1,0 +1,11 @@
+# Hotărârea Parlamentului nr. 65 din 06.04.2017 privind revizuirea tarifelor la serviciile medico-sanitare contra plată
+
+HOTĂRÎRE privind revizuirea tarifelor la serviciile medico-sanitare contra plată
+
+Ca rezultat al audierii și dezbaterii în ședința plenară a Parlamentului a raportului ministrului sănătății, doamnei Ruxanda Glavan, în cadrul examinării moțiunii simple asupra politicilor realizate în domeniul sănătății, Ca urmare a discuțiilor și consultărilor, organizate de Comisia protecție socială, sănătate și familie a Parlamentului, cu reprezentanții Guvernului, ai Ministerului Sănătății, ai Companiei Naționale de Asigurări în Medicină, cu experți locali și internaționali, pe marginea Metodologiei stabilirii tarifelor pentru prestarea serviciilor medico-sanitare, aprobată prin Hotărîrea Guvernului nr. 1020/2011 cu privire la tarifele pentru serviciile medico-sanitare, precum și pe marginea cuantumului tarifelor la serviciile medico-sanitare, aprobate și majorate prin Hotărîrea Guvernului nr. 1460/2016, care au scos în evidență anumite lacune ale metodei de stabilire a tarifelor, Ținînd cont de spectrul limitat al serviciilor medicosanitare incluse în Programul unic al asigurării obligatorii de asistență medicală, aprobat prin Hotărîrea Guvernului nr. 1387/2007, precum și de alți factori obiectivi care
+
+determină populația să apeleze la serviciile medicale cu plată, Luînd în considerare nivelul redus al venitului disponibil și al puterii de cumpărare scăzute a cetățenilor, În scopul preîntîmpinării reducerii accesului cetățenilor la serviciile medico-sanitare, Parlamentul adoptă prezenta hotărîre. Articol unic. – Se solicită Guvernului: 1) să revizuiască și să precizeze Metodologia stabilirii tarifelor pentru prestarea serviciilor medico-sanitare, aprobată prin Hotărîrea Guvernului nr. 1020/ 2011 cu privire la tarifele pentru serviciile medico-sanitare; 2) în termen de 30 de zile din data adoptării prezentei hotărîri, să opereze modificări și ajustări în metodologia indicată la pct. 1), cu modificarea ulterioară a Hotărîrii Guvernului nr. 1460/2016 cu privire la aprobarea modificărilor și completărilor ce se operează în Hotărîrea Guvernului nr. 1020 din 29 decembrie 2011.
+
+PREŞEDINTELE PARLAMENTULUI Andrian CANDU
+
+Nr. 65. Chişinău, 6 aprilie 2017.
