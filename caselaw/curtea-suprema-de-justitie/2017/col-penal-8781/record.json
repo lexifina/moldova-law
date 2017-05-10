@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal), nr. 1ra-647/2017, din 10.05.2017",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "col_penal",
+  "database_label": "Colegiul penal",
+  "source_id": 8781,
+  "number": "1ra-647/2017",
+  "decision_date": "2017-05-10",
+  "decision_date_source_quote": "10 mai 2017",
+  "record_date": "2017-05-10",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_col_penal.php?id=8781",
+  "listing": "https://jurisprudenta.csj.md/db_col_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_col_penal.php?id=8781",
+  "source_sha256": "471f414ef33a563f3aea7a0ddb362ec776474ef7fc831578176958b52d1a409b",
+  "pdf_pages": 8,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3377
+  },
+  "first_law": null
+}
