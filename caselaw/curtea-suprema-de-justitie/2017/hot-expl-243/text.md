@@ -1,0 +1,36 @@
+---
+court: "Curtea Supremă de Justiție a Republicii Moldova"
+court_en: "Supreme Court of Justice of the Republic of Moldova"
+date: 2017-05-15
+number: "10"
+type: "Hotărâre explicativă a Plenului"
+url: "https://jurisprudenta.csj.md/search_hot_expl.php?id=243"
+pdf: "https://jurisprudenta.csj.md/search_hot_expl.php?id=243"
+source: "Curtea Supremă de Justiție, jurisprudenta.csj.md (baza de date a hotărârilor; text din PDF-ul oficial)"
+college: "Plenul CSJ, hotărâri explicative"
+subject: "Pentru modificarea si completarea Hotărârii Plenului Curtii Supreme de Justitie nr. 2 din 26.12.2011 Cu privire la practica judiciară de aplicare a legislatiei penale, ce reglementează circulatia substantelor narcotice, psihotrope sau a analogilor lor si a precursorilor"
+---
+
+# Hotărâre explicativă a Plenului nr. 10 din 2017-05-15: Pentru modificarea si completarea Hotărârii Plenului Curtii Supreme de Justitie nr. 2 din 26.12.2011 Cu privire la practica judiciară de aplicare a legislatiei penale, ce reglementează circulatia substantelor narcotice, psihotrope sau a analogilor lor si a precursorilor
+
+```
+H O T Ă R Â R EA PLENULUI CURŢII SUPREME DE JUSTIŢIE
+Pentru modificarea și completarea Hotărârii Plenului Curții Supreme de Justiție nr. 2 din 26.12.2011 ,,Cu privire la practica judiciară de aplicare a legislaţiei penale, ce reglementează circulaţia substanţelor narcotice, psihotrope sau a analogilor lor şi a precursorilor”
+Ținând cont de modificările și completările operate în Codul penal al R. Moldova, aprobat prin Legea nr. 985-XV din 18.04.2002, precum și în Codul contravențional al R. Moldova, aprobat prin Legea nr. 218 din 24.10.2008, în baza art. 2 lit. d), art. 16 lit. c) din Legea cu privire la Curtea Supremă de Justiție, art. 39 pct. Cod de procedură penală, Plenul Curții Supreme de Justiție
+hotărăște:
+Se modifică Hotărârea Plenului Curții Supreme de Justiţie nr. 2 din 26.12.2011 ,,Cu privire la practica judiciară de aplicare a legislaţiei penale, ce reglementează circulaţia substanţelor narcotice, psihotrope sau a analogilor lor şi a precursorilor”, după cum urmează:
+1. În denumirea și în tot cuprinsul hotărârii: - textele ,,substanţelor narcotice, psihotrope sau (și cu) analogilor lor (acestora)” se substituie cu textele ,,droguri, etnobotanice sau analogii acestora”; - textele ,,substanțe narcotice sau psihotrope” se substituie cu textele ,,droguri sau etnobotanice”; - textele ,,substanțe narcotice, psihotrope” se substituie cu textele ,,droguri, etnobotanice”; - textele ,,preparate narcotice sau psihotrope” și ,,preparate și (ori) substanțe narcotice sau psihotrope” se substituie cu textele ,,droguri”; - textele ,,semănatul plantelor care conțin substanțe narcotice sau psihotrope” se substituie cu textele ,,semănatul plantelor ce conțin droguri sau semănatul plantelor pentru fabricarea produselor etnobotanice”; - textele ,,cultivarea plantelor care conţin substanţe narcotice sau alte substanțe psihotrope” și ,,cultivarea plantelor care conţin substanţe narcotice sau psihotrope” se substituie cu textele ,,cultivarea plantelor care conţin droguri ori plantelor pentru fabricarea produselor etnobotanice”, la formele gramaticale corespunzătoare.
+2. Punctul 2 va avea următorul conținut: „Noţiunile de droguri, precursori, etnobotanice şi analogii acestora sunt stipulate în art. 1341 Cod penal. Pentru determinarea tipului de droguri, precursori, etnobotanice şi analogii acestora, a proporţiilor acestora, a denumirilor şi proprietăţilor lor, a originii, modului
+
+de preparare, prelucrare, precum şi pentru stabilirea apartenenţei plantelor la cele care conţin droguri, precursori, etnobotanice şi analogii acestora ce constituie obiectul acţiunilor criminale, sunt necesare cunoştinţe speciale, instanţele de judecată trebuie să dispună de concluziile expertizei, efectuate doar conform metodicii aprobate de Comitetul permanent de control asupra drogurilor de pe lângă Ministerul Sănătăţii al R. Moldova, care se vor aprecia în cumul cu alte probe.
+Obiecte materiale ale infracţiunii sunt: a) plantele şi seminţele plantelor care conţin droguri; b) plantele pentru fabricarea produselor etnobotanice; c) drogurile sau analogii lor; d) etnobotanicele sau analogii acestora; e) precursorii; f) materialele şi utilajele destinate producerii sau prelucrării drogurilor lor sau a analogilor acestora. Plantele care conţin droguri sunt enumerate în compartimentul III din Lista substanţelor narcotice, psihotrope şi a plantelor care conţin astfel de substanţe, depistate în trafic ilicit, precum şi cantităţile acestora”.
+3. Hotărârea se completează cu punctul 21, care va avea următorul cuprins: „- prin droguri se înţeleg plantele sau substanţele stupefiante ori psihotrope, sau amestecurile ce conţin asemenea plante ori substanţe, stabilite de Guvern; - prin stupefiante se înţeleg substanţele înscrise în anexele la Convenţia unică a Naţiunilor Unite asupra substanţelor stupefiante din 1961, modificată prin Protocolul din 1972 şi prevăzute în actele normative ale Guvernului; - prin substanţe psihotrope se înţeleg substanţele înscrise în anexele la Convenţia asupra substanţelor psihotrope din 1971 şi prevăzute în actele normative ale Guvernului; - prin precursor se înţelege substanţa de origine naturală sau sintetică, utilizată ca materie primă, la producerea de substanţe stupefiante sau psihotrope; - prin produse etnobotanice (etnobotanice) se înţeleg amestecurile de prafuri şi/sau plante sau amestecurile de ierburi şi diverse părţi de plante, stropite cu substanţe chimice, care produc schimbări ce induc efecte fiziologice şi/sau mentale, halucinogene şi/sau acţiuni psihoactive; - prin analog al substanţei stupefiante sau psihotrope se înţelege orice substanţă sau asociere de substanţe de origine naturală ori sintetică, în orice stare fizică, sau orice produs, plantă, ciupercă, ori părţi ale acestora, care are capacitatea de a produce efecte psihoactive şi care, indiferent de conţinutul său, denumirea sa, modul său de administrare, de prezentare sau de publicitatea care i se face, este ori poate fi folosită în locul unei substanţe sau al unui preparat stupefiant, psihotrop ori cu efect psihotrop sau în locul unei plante ori substanţe, aflate sub control naţional şi/sau internaţional. Listele de substanţe stupefiante, psihotrope şi de precursori se aprobă, se modifică şi se completează de către Guvern. În cazul sustragerii, însuşirii, extorcării sau a altor acţiuni ilegale cu droguri, precursori, etnobotanice sau analogi ai acestora, proporţiile acestora – mici, mari sau
+
+deosebit de mari – se determină conform cantităţilor mici, mari sau deosebit de mari, stabilite de Guvern.
+Prin circulaţia drogurilor, precursorilor, etnobotanicelor şi analogilor acestora se înţeleg orice operaţiuni precum experimentarea, elaborarea, producerea (fabricarea), prepararea, cultivarea, extragerea, prelucrarea, transformarea, deţinerea, stocarea, păstrarea, livrarea, eliberarea, distribuţia, expedierea, transportul, procurarea (cumpărarea), comercializarea, distrugerea, importul, exportul, utilizarea, promovarea acestora şi alte activităţi conexe.”
+
+Preşedintele Curţii Supreme de Justiţie
+Chişinău, 15. 05. 2017, nr. 10.
+
+Mihai Poalelungi
+```
