@@ -1,0 +1,68 @@
+---
+court: "Curtea Constituțională a Republicii Moldova"
+court_en: "Constitutional Court of the Republic of Moldova"
+date: 2017-07-27
+number: "26"
+type: "Hotărâre"
+url: "https://constcourt.md/ccdocview.php?tip=hotariri&docid=625&l=ro"
+pdf: "https://constcourt.md/public/ccdoc/hotariri/ro-h26105e2017159b0.pdf"
+source: "Curtea Constituțională a Republicii Moldova, constcourt.md (registrul actelor; text din PDF-ul oficial)"
+subiect: "Comisia Electorală Centrală"
+tip_hotarare: "validarea unui mandat de deputat"
+prevedere: "declararea calității de deputat"
+---
+
+# Hotărârea nr. 26 privind validarea unui mandat de deputat în Parlamentul Republicii Moldova
+
+```
+Republica Moldova CURTEA CONSTITUŢIONALĂ
+HOTĂRÂRE PRIVIND VALIDAREA
+unui mandat de deputat în Parlamentul Republicii Moldova (Sesizarea nr 105e/2017)
+CHIŞINĂU 27 iulie 2017
+
+2 HOTĂRÂRE CU PRIVIRE LA VALIDAREA UNUI MANDAT DE DEPUTAT ÎN PARLAMENTUL REPUBLICII MOLDOVA
+În numele Republicii Moldova, Curtea Constituţională, statuând în următoarea componenţă:
+Dl Tudor PANȚÎRU, președinte Dl Aurel BĂIEȘU, Dl Igor DOLEA, Dna Victoria IFTODI, Dl Veaceslav ZAPOROJAN, judecători, cu participarea dnei grefier Eugenia Mîța,
+Având în vedere sesizarea depusă la 25 iulie 2017, înregistrată la aceeaşi dată, Examinând sesizarea în şedinţă plenară publică, Având în vedere actele şi lucrările dosarului, Deliberând în camera de consiliu,
+Pronunţă următoarea hotărâre:
+PROCEDURA
+1. La originea cauzei se află sesizarea Comisiei Electorale Centrale privind validarea unui mandat de deputat în Parlamentul Republicii Moldova, depusă la Curtea Constituţională la 25 iulie 2017, în temeiul articolelor 62, 69 alin. (1) şi 135 alin. (1) lit. e) din Constituţie, 4 alin. (1) lit. e) din Legea cu privire la Curtea Constituţională şi 4 alin. (1) lit. e), 16 alin. (1) şi 38 alin. (4) din Codul jurisdicţiei constituţionale.
+2. Prin decizia Curţii Constituţionale din 26 iulie 2017 sesizarea a fost declarată admisibilă, fără a prejudeca fondul cauzei.
+3. La şedinţa publică a Curţii au participat dna Rodica Ciubotaru, vicepreședintele Comisiei Electorale Centrale, și dl Vasile Bolea, reprezentantul fracţiunii parlamentare a Partidului Socialiștilor din Republica Moldova.
+LEGISLAŢIA PERTINENTĂ
+4. Prevederile relevante ale Constituţiei (republicată în M.O., 2016, nr. 78, art. 140) sunt următoarele:
+
+3 HOTĂRÂRE CU PRIVIRE LA VALIDAREA UNUI MANDAT DE DEPUTAT ÎN PARLAMENTUL REPUBLICII MOLDOVA
+Articolul 62 Validarea mandatului de deputat
+„Curtea Constituţională, la propunerea Comisiei Electorale Centrale, hotărăşte validarea mandatului de deputat sau nevalidarea lui în cazul încălcării legislaţiei electorale.”
+Articolul 69 Mandatul deputaţilor
+„(1) Deputaţii intră în exerciţiul mandatului sub condiţia validării.
+[…].”
+5. Prevederile relevante ale Hotărârii Parlamentului nr. 171 din 20 iulie 2017 privind declararea vacanței unui mandat de deputat în Parlament sunt următoarele:
+„Art.1. - Se constată încetarea calității de deputat în Parlament a doamnei Irina MIZDRENCO.
+Art.2. - Se declară vacant un mandat de deputat în Parlament, care aparține Partidului Socialiștilor din Republica Moldova.
+Art.3. - Prezenta hotărâre intră în vigoare la data adoptării.”
+ÎN DREPT
+6. Prin Hotărârea nr. 171 din 20 iulie 2017, Parlamentul Republicii Moldova a declarat vacant un mandat de deputat pe lista Partidului Socialiștilor din Republica Moldova, ca urmare a încetării calității de deputat a doamnei Irina Mizdrenco, aleasă din partea acestui partid.
+7. Comisia Electorală Centrală, prin Hotărârea nr. 1048 din 25 iulie 2017, a luat act de vacanţa unui mandat de deputat și a înaintat Curţii Constituţionale propunerea de a declara ales în calitate de deputat în Parlamentul Republicii Moldova, cu validarea mandatului, pe dl Petru Corduneanu, candidat supleant pe lista Partidului Socialiștilor din Republica Moldova, prezentând materialele respective.
+8. Astfel, în conformitate cu prevederile articolului 62 din Constituţie, Curtea Constituţională, la propunerea Comisiei Electorale Centrale, hotărăşte validarea mandatului de deputat sau nevalidarea lui în cazul încălcării legislaţiei electorale.
+9. Potrivit articolului 69 alin. (1) din Constituţie, deputaţii intră în exerciţiul mandatului sub condiţia validării.
+10. Candidatul supleant va fi declarat ales de către Curtea Constituţională, la adresarea Comisiei Electorale Centrale, dacă, din anumite motive, un mandat de deputat aparţinând partidului pe care îl reprezintă va deveni vacant.
+
+4 HOTĂRÂRE CU PRIVIRE LA VALIDAREA UNUI MANDAT DE DEPUTAT ÎN PARLAMENTUL REPUBLICII MOLDOVA
+11. Din materialele Comisiei Electorale Centrale rezultă că a devenit vacant un mandat de deputat în Parlament aparţinând Partidului Socialiștilor din Republica Moldova.
+12. La 9 decembrie 2014, prin Hotărârea nr. 29, Curtea Constituţională a confirmat rezultatele alegerilor pentru Parlamentul Republicii Moldova din 30 noiembrie 2014, cu validarea mandatelor deputaţilor aleşi, și a confirmat listele candidaților supleanți la funcția de deputat în Parlamentul Republicii Moldova.
+13. Astfel, dl Petru Corduneanu se regăsește pe lista candidaţilor supleanţi la funcţia de deputat în Parlamentul Republicii Moldova de legislatura a XX-a din partea Partidului Socialiștilor din Republica Moldova.
+14. Candidatul supleant dl Petru Corduneanu a prezentat Comisiei Electorale Centrale declaraţia, prin care a acceptat mandatul de deputat în Parlamentul Republicii Moldova.
+15. În şedinţa plenară nu au fost stabilite circumstanţe de natură să împiedice validarea mandatului de deputat în Parlament atribuit de Comisia Electorală Centrală dlui Petru Corduneanu, a.n. 1963, domiciliat în mun. Chișinău, jurist, candidat supleant pe lista Partidului Socialiștilor din Republica Moldova.
+Pentru considerentele expuse, în conformitate cu prevederile articolelor 140 alin. (2) din Constituţie, 26 din Legea cu privire la Curtea Constituţională, 4 alin. (1) lit. e) şi 62 lit. d) din Codul jurisdicţiei constituţionale, Curtea Constituţională
+HOTĂRĂŞTE:
+1. Se declară ales în calitate de deputat în Parlamentul Republicii Moldova, cu validarea mandatului, dl Petru Corduneanu, pe lista Partidului Socialiștilor din Republica Moldova.
+2. Prezenta hotărâre este definitivă, nu poate fi supusă nici unei căi de atac, intră în vigoare la data adoptării şi se publică în Monitorul Oficial al Republicii Moldova.
+
+Preşedinte
+
+Tudor PANȚÎRU
+
+Chişinău, 27 iulie 2017 HCC nr. 26 Dosarul nr. 105e/2017
+```
