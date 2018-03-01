@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Plenul Colegiului penal), nr. 4-1re-50/2018, din 01.03.2018",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "plen_penal",
+  "database_label": "Plenul Colegiului penal",
+  "source_id": 1517,
+  "number": "4-1re-50/2018",
+  "decision_date": "2018-03-01",
+  "decision_date_source_quote": "01 martie 2018",
+  "record_date": "2018-03-01",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_plen_penal.php?id=1517",
+  "listing": "https://jurisprudenta.csj.md/db_plen_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_plen_penal.php?id=1517",
+  "source_sha256": "a063312f0826b9e00eb5e3771a086fdb614aa0072bc2c3161c89f6ca8cd7c118",
+  "pdf_pages": 28,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 15255
+  },
+  "first_law": null
+}
