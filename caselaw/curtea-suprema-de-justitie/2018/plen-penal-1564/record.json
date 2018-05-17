@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Plenul Colegiului penal), nr. 4-1re-96/2018, din 17.05.2018",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "plen_penal",
+  "database_label": "Plenul Colegiului penal",
+  "source_id": 1564,
+  "number": "4-1re-96/2018",
+  "decision_date": "2018-05-17",
+  "decision_date_source_quote": "17 mai 2018",
+  "record_date": "2018-05-17",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_plen_penal.php?id=1564",
+  "listing": "https://jurisprudenta.csj.md/db_plen_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_plen_penal.php?id=1564",
+  "source_sha256": "e38405b480e54ea4e327945e568e640ac95ce421f8d7f3be3f2fe9c39ff61133",
+  "pdf_pages": 25,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 10576
+  },
+  "first_law": null
+}
