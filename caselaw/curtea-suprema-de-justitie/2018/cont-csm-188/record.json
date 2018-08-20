@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal (contestații CSM)), nr. 3-13/18, din 20.08.2018",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "cont_csm",
+  "database_label": "Colegiul penal (contestații CSM)",
+  "source_id": 188,
+  "number": "3-13/18",
+  "decision_date": "2018-08-20",
+  "decision_date_source_quote": "20 august 2018",
+  "record_date": "2018-08-20",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_cont_csm.php?id=188",
+  "listing": "https://jurisprudenta.csj.md/db_cont_csm.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_cont_csm.php?id=188",
+  "source_sha256": "2a447b343f103df93c06ed480469222453246b99138e5858f0f8a9a8c8c1cf39",
+  "pdf_pages": 1,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 174
+  },
+  "first_law": null
+}
