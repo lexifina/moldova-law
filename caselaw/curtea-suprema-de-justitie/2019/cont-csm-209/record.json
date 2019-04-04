@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Colegiul penal (contestații CSM)), nr. 3d-6/19, din 04.04.2019",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "cont_csm",
+  "database_label": "Colegiul penal (contestații CSM)",
+  "source_id": 209,
+  "number": "3d-6/19",
+  "decision_date": "2019-04-04",
+  "decision_date_source_quote": "04  aprilie 2019",
+  "record_date": "2019-04-04",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_cont_csm.php?id=209",
+  "listing": "https://jurisprudenta.csj.md/db_cont_csm.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_cont_csm.php?id=209",
+  "source_sha256": "0a9e3f17ec238e0b7da81d59fe0b82af7943e4bf8bbac2a170886d8582a08226",
+  "pdf_pages": 3,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 1070
+  },
+  "first_law": null
+}
