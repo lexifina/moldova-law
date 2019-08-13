@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Plenul Colegiului penal), nr. 4-1re-175/2019, din 13.08.2019",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "plen_penal",
+  "database_label": "Plenul Colegiului penal",
+  "source_id": 1863,
+  "number": "4-1re-175/2019",
+  "decision_date": "2019-08-13",
+  "decision_date_source_quote": "13 august 2019",
+  "record_date": "2019-08-13",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_plen_penal.php?id=1863",
+  "listing": "https://jurisprudenta.csj.md/db_plen_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_plen_penal.php?id=1863",
+  "source_sha256": "05dca9aa62fc63e27a7e2fc9b4b1e062577a6eb629fe48b2e0c2a6defa4b3948",
+  "pdf_pages": 5,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 2194
+  },
+  "first_law": null
+}
