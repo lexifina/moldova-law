@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Plenul Colegiului penal), nr. 4-1re-254/2019, din 10.12.2019",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "plen_penal",
+  "database_label": "Plenul Colegiului penal",
+  "source_id": 1929,
+  "number": "4-1re-254/2019",
+  "decision_date": "2019-12-10",
+  "decision_date_source_quote": "10 decembrie 2019",
+  "record_date": "2019-12-10",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_plen_penal.php?id=1929",
+  "listing": "https://jurisprudenta.csj.md/db_plen_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_plen_penal.php?id=1929",
+  "source_sha256": "364ff54d502d595b7fb17dc5c2851b90eec9c27b1f4f02c9e4f992bc1a538b0b",
+  "pdf_pages": 7,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 3281
+  },
+  "first_law": null
+}
