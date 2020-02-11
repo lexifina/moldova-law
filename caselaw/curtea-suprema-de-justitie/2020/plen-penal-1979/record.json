@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Plenul Colegiului penal), nr. 4-1re-54/2020, din 11.02.2020",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "plen_penal",
+  "database_label": "Plenul Colegiului penal",
+  "source_id": 1979,
+  "number": "4-1re-54/2020",
+  "decision_date": "2020-02-11",
+  "decision_date_source_quote": "11 februarie 2020",
+  "record_date": "2020-02-11",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_plen_penal.php?id=1979",
+  "listing": "https://jurisprudenta.csj.md/db_plen_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_plen_penal.php?id=1979",
+  "source_sha256": "a4c6e54790e616096a4119b59fd44ddadd10ad240239ea5630021a2430b010fb",
+  "pdf_pages": 17,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 8441
+  },
+  "first_law": null
+}
