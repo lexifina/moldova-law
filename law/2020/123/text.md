@@ -1,0 +1,19 @@
+# Legea nr. 123 din 09.07.2020 pentru modificarea articolului 1 din Legea nr. 71/2020 privind anularea examenelor naționale de absolvire a programelor de studii în învățământul general, sesiunea de examene 2020
+
+LEGE pentru modificarea articolului 1 din Legea nr. 71/2020 privind anularea examenelor naționale de absolvire a programelor de studii în învățământul general, sesiunea de examene 2020
+
+Parlamentul adoptă prezenta lege organică.
+
+Art. I. – Articolul 1 din Legea nr. 71/2020 privind anularea examenelor naționale de absolvire a programelor de studii în învățământul general, sesiunea de examene 2020 (Monitorul Oficial al Republicii Moldova, 2020, nr. 131–141, art. 235) se modifică după cum urmează: punctul 4) va avea următorul cuprins: „4) Se eliberează diploma de bacalaureat, care conferă dreptul de admitere în învățământul superior și în învățământul profesional tehnic postsecundar nonterțiar, cu calcularea notelor pentru probele de examen de bacalaureat în conformitate cu prevederile prezentei legi, pentru restanțierii din anii precedenți, persoanele care au finalizat programa de liceu în instituțiile de învățământ superior
+
+și persoanele care au solicitat susținerea examenului de bacalaureat în regim de externat și au finalizat programa de liceu cu medii anuale la disciplinele școlare și media generală mai mari sau egale cu „5” (cinci), care s-au înscris, în termenele stabilite, pentru a susține examenul de bacalaureat în sesiunea de examene 2020.” articolul se completează cu punctele 41)–43) cu următorul cuprins: „41) Pentru persoanele care au finalizat programa de liceu în instituțiile de învățământ superior și persoanele care au solicitat susținerea examenului de bacalaureat în regim de externat, care s-au înscris, în termenele stabilite, pentru a susține examenul de bacalaureat în sesiunea de examene 2020, notele pentru probele de examen reprezintă media
+
+aritmetică, cu rotunjire până la întreg, a mediilor anuale obținute de elevi pe parcursul claselor a X-a – a XII-a în învățământul liceal/anilor de studii I–III în învățământul profesional tehnic postsecundar/clasei a XI-a și al anului I compensator de studii în învățământul superior/claselor a X-a – a XII-a sau, după caz, a XI-a – a XII-a, în învățământul echivalent învățământului liceal la disciplinele respective. 42) Pentru candidații restanțieri care s-au înscris, în termenele stabilite, pentru a susține examenul de bacalaureat în sesiunea de examene 2020, notele pentru probele de examen care au fost promovate în sesiunile anterioare sunt recunoscute, iar notele pentru probele de examen care nu au fost promovate în sesiunile anterioare reprezintă media aritmetică, cu rotunjire până la întreg, a mediilor anuale obținute de elevi pe parcursul claselor a X-a – a XII-a în învățământul liceal/anilor de studii I–III în învățământul profesional tehnic postsecundar/clasei a XI-a și al anului I
+
+compensator de studii în învățământul superior/claselor a X-a – a XII-a sau, după caz, a XI-a – a XII-a, în învățământul echivalent învățământului liceal la disciplinele respective. 43) Se eliberează certificatul de studii gimnaziale pentru candidații restanțieri care s-au înscris, în termenele stabilite, pentru a susține examenele de absolvire a gimnaziului în sesiunea de examene 2020, cu calcularea notelor pentru probele de examen în conformitate cu prevederile prezentei legi. Notele pentru probele de examen care au fost promovate în sesiunile anterioare sunt recunoscute, iar notele pentru probele de examen care nu au fost promovate în sesiunile anterioare reprezintă media aritmetică, cu rotunjire până la întreg, a mediilor anuale obținute de elevi pe parcursul claselor a VII-a – a IX-a la disciplinele respective.”
+
+Art. II. – Prezenta lege intră în vigoare la data publicării în Monitorul Oficial al Republicii Moldova. Zinaida GRECEANÎI
+
+PREȘEDINTELE PARLAMENTULUI
+
+Nr. 123. Chișinău, 9 iulie 2020.
