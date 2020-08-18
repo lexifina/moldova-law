@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Plenul Colegiului penal), nr. 4-1re-173/2020, din 18.08.2020",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "plen_penal",
+  "database_label": "Plenul Colegiului penal",
+  "source_id": 2075,
+  "number": "4-1re-173/2020",
+  "decision_date": "2020-08-18",
+  "decision_date_source_quote": "18 august 2020",
+  "record_date": "2020-08-18",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_plen_penal.php?id=2075",
+  "listing": "https://jurisprudenta.csj.md/db_plen_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_plen_penal.php?id=2075",
+  "source_sha256": "fdc759f3a19664f45ff9d99b8ade92a11fb7d92ce9146306561ef9224b5fe70b",
+  "pdf_pages": 18,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 7187
+  },
+  "first_law": null
+}
