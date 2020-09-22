@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Plenul Colegiului penal), nr. 4-1re-98/2020, din 22.09.2020",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "plen_penal",
+  "database_label": "Plenul Colegiului penal",
+  "source_id": 2089,
+  "number": "4-1re-98/2020",
+  "decision_date": "2020-09-22",
+  "decision_date_source_quote": "22 septembrie 2020",
+  "record_date": "2020-09-22",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_plen_penal.php?id=2089",
+  "listing": "https://jurisprudenta.csj.md/db_plen_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_plen_penal.php?id=2089",
+  "source_sha256": "6e6c0c9de3a2dbb4346dce6a3d29aae9548d559d3b693f5410ebf447b7d5ea3f",
+  "pdf_pages": 12,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 5657
+  },
+  "first_law": null
+}
