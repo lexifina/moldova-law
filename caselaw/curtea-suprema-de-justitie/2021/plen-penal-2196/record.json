@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Plenul Colegiului penal), nr. 4-1re-33/2021, din 01.03.2021",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "plen_penal",
+  "database_label": "Plenul Colegiului penal",
+  "source_id": 2196,
+  "number": "4-1re-33/2021",
+  "decision_date": "2021-03-01",
+  "decision_date_source_quote": "01 martie 2021",
+  "record_date": "2021-03-01",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_plen_penal.php?id=2196",
+  "listing": "https://jurisprudenta.csj.md/db_plen_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_plen_penal.php?id=2196",
+  "source_sha256": "72cd2b9880f126dabe4ba118c77b7a7e98601887c11dad93d6f73795bc098ba2",
+  "pdf_pages": 20,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 9198
+  },
+  "first_law": null
+}
