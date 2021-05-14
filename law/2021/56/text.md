@@ -1,0 +1,17 @@
+# Legea nr. 56 din 09.04.2021 pentru modificarea unor acte normative
+
+LEGE pentru modificarea unor acte normative
+
+Parlamentul adoptă prezenta lege organică.
+
+Art. I. – Articolul 17 din Legea nr. 60/2012 privind incluziunea socială a persoanelor cu dizabilități (Monitorul Oficial al Republicii Moldova, 2012, nr. 155–159, art. 508), cu modificările ulterioare, se modifică după cum urmează: alineatul (1) va avea următorul cuprins: „(1) În scopul asigurării unei vieți independente persoanelor cu dizabilități, autoritățile publice centrale și locale, organizațiile nonguvernamentale, agenții economici, indiferent de forma de organizare juridică, în funcție de competențele lor funcționale, evaluează situația în domeniu și întreprind măsuri concrete pentru a facilita accesul persoanelor cu dizabilități, în condiții de egalitate cu ceilalți, la mediul fizic, la transport, la informație și la mijloacele de comunicare, inclusiv la tehnologia informației și la comunicațiile electronice, la alte utilități și servicii deschise sau furnizate publicului, atât în localitățile urbane, cât și în localitățile rurale, inclusiv prin adaptarea, rezervarea și semnalizarea prin semnul internațional a cel puțin 4% din numărul total al locurilor de parcare, dar nu mai puțin de 2 locuri, pentru parcarea gratuită a mijloacelor de transport pentru persoane cu dizabilități, în conformitate cu normativele în vigoare.” articolul se completează cu alineatul (4) cu următorul cuprins: „(4) În spațiile de parcare ale domeniului public și în cele de la domiciliul persoanelor cu dizabilități, administratorul acestora repartizează persoanelor cu dizabilități, la solicitare, locuri de parcare gratuită cât mai aproape posibil de intrarea în clădire.”
+
+Art. II. – La articolul 240 din Codul contravențional al Republicii Moldova nr. 218/2008 (republicat în Monitorul Oficial al Republicii Moldova, 2017, nr. 78–84, art. 100), cu modificările ulterioare, alineatul (1) va avea următorul cuprins: „(1) Nerespectarea de către conducătorul de vehicul a indicatoarelor rutiere de prioritate, a indicatoarelor de interzicere și de sens obligatoriu, a indicatoarelor de informare privind locul de staționare rezervat vehiculelor conduse de persoane cu dizabilități, privind direcția permisă de deplasare, a marcajului rutier al drumului privind acordarea dreptului prioritar de circulație, dreptului privind delimitarea benzilor de circulație pe sens opus și a celor destinate vehiculelor de rută, a marcajului rutier al locului de staționare rezervat vehiculelor conduse de persoane cu dizabilități, nerespectarea regulilor de circulație privind începerea deplasării și schimbarea direcției de mers, privind poziția pe carosabil, privind depășirea vehiculelor, privind traversarea intersecțiilor și a locurilor de oprire a transportului public, privind remorcarea vehiculelor, privind transportul persoanelor și al încărcăturilor, privind deplasarea pe autostrăzi, nerespectarea exigențelor de folosire a dispozitivelor de iluminat la căderea întunericului sau în condiții de vizibilitate redusă se sancționează cu amendă de la 15 la 30 de unități convenționale cu aplicarea a 3 puncte de penalizare.”
+
+Art. III. – (1) Prezenta lege intră în vigoare la data publicării în Monitorul Oficial al Republicii Moldova.
+
+(2) Guvernul, în termen de o lună de la data publicării prezentei legi, va aduce actele sale normative în concordanță cu prevederile acesteia.
+
+PREŞEDINTELE PARLAMENTULUI Zinaida GRECEANÎI
+
+Nr. 56. Chişinău, 9 aprilie 2021.
