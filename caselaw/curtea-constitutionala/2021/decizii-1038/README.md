@@ -1,0 +1,9 @@
+# Decizia nr. 123 din 03.08.2021 de inadmisibilitate a sesizării nr. 108g/2021 privind excepția de neconstituționalitate a unor prevederi din articolul 264/1 alin. (1) din Codul penal
+
+- Date: 2021-08-03
+- Court: Curtea Constituțională a Republicii Moldova
+- Type: Decizie
+- Number: 123
+- Source page: https://constcourt.md/ccdocview.php?tip=decizii&docid=1038&l=ro
+- Official PDF: https://constcourt.md/public/ccdoc/decizii/d_123_2021_108g_2021_rou.pdf
+- Subject of the referral: Judecătoria Chișinău, sediul Buiucani , Nicolae Guzun, parte în proces
