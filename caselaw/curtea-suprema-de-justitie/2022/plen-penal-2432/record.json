@@ -1,0 +1,25 @@
+{
+  "title": "Decizia CSJ (Plenul Colegiului penal), nr. 4-1re-241/21, din 09.02.2022",
+  "court": "Curtea Supremă de Justiție a Republicii Moldova",
+  "database": "plen_penal",
+  "database_label": "Plenul Colegiului penal",
+  "source_id": 2432,
+  "number": "4-1re-241/21",
+  "decision_date": "2022-02-09",
+  "decision_date_source_quote": "09 februarie 2022",
+  "record_date": "2022-02-09",
+  "in_force": null,
+  "source": "https://jurisprudenta.csj.md/search_plen_penal.php?id=2432",
+  "listing": "https://jurisprudenta.csj.md/db_plen_penal.php",
+  "official_pdf": "https://jurisprudenta.csj.md/search_plen_penal.php?id=2432",
+  "source_sha256": "f1cc91cf8a2020f2faf0092c3a74afddb8eec6de4ff02e257119c33f5351902d",
+  "pdf_pages": 21,
+  "record_type": "court-decision",
+  "text_status": "metadata-only-personal-data",
+  "privacy_basis": "database of decisions about individual persons (penal / CSM contestations)",
+  "source_credit": "Curtea Supremă de Justiție a Republicii Moldova",
+  "text_check": {
+    "pymupdf_words": 12429
+  },
+  "first_law": null
+}
