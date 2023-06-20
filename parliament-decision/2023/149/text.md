@@ -1,0 +1,27 @@
+# Hotărârea Parlamentului nr. 149 din 09.06.2023 privind aprobarea Platformei de dialog și participare civică la procesul decizional al Parlamentului
+
+HOTĂRÂRE privind aprobarea Platformei de dialog și participare civică la procesul decizional al Parlamentului
+
+Luând în considerare necesitatea unei mai largi deschideri a Parlamentului față de cetățeni, Conștientizând faptul că sporirea gradului de transparență în procesul decizional este o garanție a încrederii reciproce dintre stat și cetățean, Pornind de la aspirațiile europene ale Republicii Moldova, împărtășind necesitatea dialogului deschis, transparent și regulat cu societatea civilă în asigurarea unui proces democratic de luare a deciziilor prin facilitarea accesului la activitatea Parlamentului și prin implicarea în procesul de luare a deciziilor, ținând cont de responsabilitatea și rolul acestuia pentru viitorul țării, În temeiul art. 66 lit.
+
+a) din Constituția Republicii Moldova, al Regulamentului Parlamentului, adoptat prin Legea
+
+nr. 797/1996, al Legii nr. 239/2008 privind transparența în procesul decizional și al Legii nr. 100/2017 cu privire la actele normative, Parlamentul adoptă prezenta hotărâre.
+
+Art. 1. – Se aprobă crearea Platformei de dialog și participare civică la procesul decizional al Parlamentului (se anexează).
+
+Art. 2. – La data intrării în vigoare a prezentei hotărâri se abrogă Hotărârea Parlamentului nr. 373/2005 pentru aprobarea Concepției privind cooperarea dintre Parlament și societatea civilă.
+
+Art. 3. – Prezenta hotărâre intră în vigoare la data publicării în Monitorul Oficial al Republicii Moldova. Igor GROSU
+
+Anexă
+
+PLATFORMA de dialog și participare civică la procesul decizional al Parlamentului
+
+I. DISPOZIȚII GENERALE 1.1. Platforma de dialog și participare civică la procesul decizional al Parlamentului (în continuare – Platformă) are drept scop încurajarea inițiativelor civice, eficientizarea aportului participativ al părților interesate la procesul decizional al Parlamentului, contribuind astfel la asigurarea transparenței și la creșterea credibilității acestuia. 1.2. Prezentul document definește principiile, misiunea, obiectivele, drepturile și obligațiile, precum și formele de participare civică la procesul decizional al Parlamentului. 1.3. În sensul prezentului document, următoarele noțiuni semnifică: audiere parlamentară – întrunire pe platforma Parlamentului, în cadrul căreia se consultă opinia cetățenilor, a asociațiilor constituite în corespundere cu legea, a altor părți interesate cu privire la proiectele de acte normative sau la orice decizie a Parlamentului supusă discuțiilor; consultare publică – instrument de comunicare între Parlament și părțile interesate, având drept scop informarea și colectarea de opinii, propuneri și expertize în vederea influențării procesului decizional; parte interesată – cetățeni, asociații constituite în corespundere cu legea, persoane juridice de drept privat, care vor fi sau ar putea fi afectați de deciziile adoptate de Parlament și care pot influența procesul decizional; partici pare civică – implicare a părților interesate în procesul decizional al Parlamentului; proces decizional – procedură de elaborare, adoptare și evaluare a unui document de politici, a unui act normativ sau a oricărui proces în care Parlamentul ia o decizie care afectează publicul; recomandare – orice sugestie, propunere sau opinie cu caracter consultativ, exprimată verbal sau în scris de părțile interesate pe marginea proiectelor de decizii elaborate. II. PRINCIPIILE DIALOGULUI ȘI PARTICIPĂRII CIVICE 2. Dialogul și participarea civică se realizează în baza
+
+următoarelor principii: 1) princi piul partici pării și implicării – implicarea plenară, în procesul de cooperare, a reprezentanților părților interesate; 2) princi piul transparenței, inclusiv financiare – desfășurarea procesului de cooperare într-o manieră deschisă, mecanismul de cooperare fiind clar atât părților interesate implicate direct în acest proces, cât și opiniei publice; 3) princi piul eficienței – implicarea constructivă, în procesul de cooperare, a reprezentanților părților interesate, astfel încât contribuțiile lor să exercite un impact pozitiv asupra dezvoltării inițiativelor legislative, iar Parlamentul să poată beneficia plenar de pe urma cooperării; 4) princi piul egalității de tratament – tratarea egală, în procesul de cooperare, a reprezentanților tuturor părților interesate; 5) princi piul egalității de șanse – exprimarea, de către reprezentanții părților interesate, a necesităților și intereselor diferitor grupuri sociale, în mod particular ale celor defavorizate și marginalizate: populația săracă, femeile, populația de etnie romă, persoanele cu dizabilități; 6) princi piul independenței – libertatea și independența reprezentanților părților interesate la stabilirea scopurilor, la luarea deciziilor și la desfășurarea activităților, acestea promovând nonpartizanatul politic, care presupune nealinierea la vreo ideologie sau politică de partid și adoptarea unei atitudini civice responsabile; 7) princi piul încrederii – cooperarea se bazează pe interacțiunea onestă, pe respectul și încrederea reciproce dintre Parlament și părțile interesate; 8) princi piul parteneriatului – implicarea plenară și stabilirea responsabilităților în vederea soluționării cât mai eficiente a problemelor din societate. III. ETAPELE ȘI FORMELE DE PARTICIPARE CIVICĂ 3.1. Participarea civică la procesul decizional al Parla-
+
+PREŞEDINTELE PARLAMENTULUI
+
+Nr. 149. Chișinău, 9 iunie 2023.
