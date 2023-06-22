@@ -1,0 +1,15 @@
+# Hotărârea Parlamentului nr. 158 din 22.06.2023 pentru modificarea articolului 3 din Hotărârea Parlamentului nr. 84/2021 privind componența numerică și nominală a Biroului permanent al Parlamentului
+
+HOTĂRÂRE pentru modificarea articolului 3 din Hotărârea Parlamentului nr. 84/2021 privind componența numerică și nominală a Biroului permanent al Parlamentului
+
+În temeiul art. 12 alin. (1) din Regulamentul Parlamentului, adoptat prin Legea nr. 797/1996, Parlamentul adoptă prezenta hotărâre.
+
+Art. I. – La articolul 3 din Hotărârea Parlamentului nr. 84/2021 privind componența numerică şi nominală a Biroului permanent al Parlamentului (Monitorul Oficial
+
+al Republicii Moldova, 2021, nr. 186–189, art. 196), cu modificările ulterioare, poziţia „ULANOV Denis – Fracțiunea parlamentară „Partidul ȘOR”” se exclude.
+
+Art. II. – Prezenta hotărâre intră în vigoare la data adoptării. Igor GROSU
+
+PREŞEDINTELE PARLAMENTULUI
+
+Nr. 158. Chişinău, 22 iunie 2023.
