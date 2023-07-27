@@ -1,0 +1,33 @@
+# Hotărârea Parlamentului nr. 187 din 07.07.2023 pentru aprobarea Programului național de dezvoltare a mass-mediei pentru anii 2023–2026
+
+HOTĂRÂRE pentru aprobarea Programului național de dezvoltare a mass-mediei pentru anii 2023–2026
+
+Parlamentul adoptă prezenta hotărâre.
+
+Art. 1. – Se aprobă Programul național de dezvoltare a mass-mediei pentru anii 2023–2026, prevăzut în anexa nr.
+
+1.
+
+Art. 2. – Autoritățile și instituțiile publice vor întreprinde măsurile necesare în vederea realizării Planului de acțiuni pentru implementarea Programului național de dezvoltare a mass-mediei pentru anii 2023–2026, prevăzut în anexa nr. 2.
+
+Art. 3. – Finanțarea acțiunilor Programului național de dezvoltare a mass-mediei pentru anii 2023–2026 se va efectua pe seama și în limita alocațiilor aprobate în acest scop în bugetele autorităților/instituțiilor implicate, precum și din alte surse, conform legislației.
+
+Art. 4. – Prezenta hotărâre intră în vigoare la data publicării în Monitorul Oficial al Republicii Moldova.
+
+Anexa nr. 1
+
+PROGRAMUL național de dezvoltare a mass-mediei pentru anii 2023–2026
+
+I. INTRODUCERE Mijloacelor de informare în masă (în continuare – massmedia) le revine un rol crucial într-un regim democratic, deoarece acestea fortifică valori sociale esențiale, precum dreptul la informație și libertatea de exprimare, fără de care nu este posibilă exercitarea celorlalte drepturi fundamentale și libertăți constituționale. Mass-media își poate adjudeca acest rol doar în condițiile independenței editoriale, autonomiei instituționale și, concomitent, ale responsabilității juridice și etice față de cetățeni și față de societate în ansamblu. Anume crearea unor asemenea condiții constituie obiectivul Concepției naționale de dezvoltare a mass-mediei din Republica Moldova, aprobată prin Legea nr. 67/2018. Sarcina este dificilă, dat fiind faptul că tehnologiile informaționale și de comunicare, devenite mijlocul principal al progresului civilizațional, aduc cu sine atât beneficii enorme, cât și pericole majore. Beneficiile vizează dezvoltarea economiei digitale, comunicarea globală, accesul în regim real la un volum colosal de cunoștințe și de informații. Pericolele vin dinspre mesajele mediatice toxice, războaiele informaționale sau atacurile cibernetice de anvergură. Noile tehnologii informaționale atrag mass-media în ample transformări dinamice, profunde și, deseori, dramatice, în măsură să o deturneze chiar de la exercitarea misiunii sale sociale tradiționale. Dezvoltarea vertiginoasă a rețelelor de socializare creează impresia eronată că necesitatea și utilitatea socială a mass-mediei dispare. Deși eronată, impresia poate degenera într-un fenomen care să delegitimeze rolul de până acum al mass-mediei în producerea și diseminarea informației. Un atare scenariu pare plauzibil deoarece mass-media face față cu greu provocărilor apărute, mai ales în situațiile în care se îndepărtează de la misiunea ei firească de a colecta, a verifica veridicitatea, a prelucra și a distribui informația. Atunci când mass-media se limitează doar la distribuirea informației, ea își pierde identitatea de instituție socială necesară și își semnează verdictul dispariției odată cu dispariția motivației existenței sale ca entitate distinctă. Serviciile mass-mediei sunt în egală măsură servicii educative, culturale și economice. Prin urmare, un mediu concurențial echitabil are importanță primordială. Pozițiile dominante în formarea opiniei publice pe piața media creează grave impedimente în calea pluralismului și libertății informației. Competența și profesionalismul corpului de jurnaliști și al managerilor media joacă un rol decisiv în funcționarea domeniului mediatic pe principii democratice și, în consecință, fortifică dreptul la informare, diversitatea culturală, pluralismul de opinii, protecția minorilor și
+
+protecția consumatorilor etc. ca valori sociale esențiale. Mass-mediei îi revine o contribuție aparte în depășirea crizelor sociale, de genul celei pandemice, precum și în consolidarea suveranității informaționale naționale, fără de care nu poate fi realizată suveranitatea statală. Mass-media trebuie dezvoltată de o manieră care să îi fortifice capacitățile și să-i valorizeze valențele în beneficiul cetățenilor și al societății în ansamblu. Prioritățile stabilite în Programul național de dezvoltare a mass-mediei pentru anii 2023–2026 (în continuare – Program) și reflectate în obiectivele sale generale derivă din:
+
+a) Concepția națională de dezvoltare a mass-mediei din Republica Moldova, adoptată prin Legea nr. 67/2018;
+
+b) disfuncționalitățile semnalate în practică, la nivel de sistem, și progresul tehnologiilor informaționale în domeniu sau transformările dinamice la care este supusă massmedia;
+
+c) Acordul de asociere Republica Moldova – Uniunea Europeană, în speță titlul IV capitolul 25 din acesta („Cooperarea în domeniul culturii, al politicii audiovizuale și al mass-mediei”). Eforturile Republicii Moldova de a securiza spațiul informațional, a cărui parte este și spațiul mediatic, sunt oportune și pe deplin motivate. Utilizarea tehnologiilor informaționale atrage după sine mutații în deprinderile cetățenilor de consum al informației. Deși televiziunea rămâne în continuare principala sursă de informare în Republica Moldova, tendința generală indică asupra întâietății pe care o va avea în scurt timp presa online, intrată într-o concurență acerbă cu rețelele de socializare. În prezent însă, analiza ofertei mediatice a tuturor tipurilor de presă scoate în evidență o cotă semnificativă de produse informaționale de o calitate îndoielnică sau chiar toxice, o bună parte dintre acestea provenind din străinătate, preponderent din Federația Rusă. Acest fapt sugerează necesitatea asanării spațiului național mediatic, pe de o parte, și cultivarea deprinderilor de consum critic al informației oferite de mass-media, pe de altă parte. La fel, urmează a fi consolidat impactul implementării modificărilor operate în legislația națională de profil. Elaborarea și implementarea unor politici informaționale, inclusiv în domeniul mediatic, trebuie să fie orientată spre întărirea suveranității informaționale ca interes național, asigurarea securității informației și spre integrarea adecvată a spațiului informațional național în cel global. E de precizat că în țările bogate din punct de vedere informațional, în domeniul informației și al infrastructurii informației este angajată mai mult de o jumătate din populația aptă de muncă. Acest fapt demonstrează că țările
+
+PREŞEDINTELE PARLAMENTULUI Igor GROSU
+
+Nr. 187. Chișinău, 7 iulie 2023.
