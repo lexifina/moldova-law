@@ -1,0 +1,1391 @@
+# Hotărârea Parlamentului nr. 383 din 07.12.2023 privind modificarea Hotărârii Parlamentului nr. 239/2020 pentru aprobarea Strategiei naționale de prevenire și combatere a spălării banilor și finanțării terorismului pentru anii 2020–2025 și a Planului de acțiuni pentru implementarea Strategiei naționale de prevenire și combatere a spălării banilor și finanțării terorismului pentru anii 2020–2025
+
+HOTĂRÂRE privind modificarea Hotărârii Parlamentului nr. 239/2020 pentru aprobarea Strategiei naționale de prevenire și combatere a spălării banilor și finanțării terorismului pentru anii 2020–2025 și a Planului de acțiuni pentru implementarea Strategiei naționale de prevenire și combatere a spălării banilor și finanțării terorismului pentru anii 2020–2025
+
+Parlamentul adoptă prezenta hotărâre.
+
+Art. I. – Hotărârea Parlamentului nr. 239/2020 pentru aprobarea Strategiei naționale de prevenire și combatere a spălării banilor și finanțării terorismului pentru anii 2020–2025 și a Planului de acțiuni pentru implementarea Strategiei naționale de prevenire și combatere a spălării banilor și finanțării terorismului pentru anii 2020–2025 (Monitorul Oficial al Republicii Moldova, 2021, nr. 33–41, art. 18), cu modificările ulterioare, se modifică după cum urmează:
+
+1. La articolul 1, textul „anexele nr. 1 și nr. 2” se substituie cu textul „anexele nr. 1–3”.
+
+2. Anexa nr. 2: în denumirea acțiunii 1.2.1, cuvintele „crimelor asociate acestora” se substituie cu cuvintele „infracțiunilor predicat”; în denumirea obiectivelor specifice 2.1 și 2.2, textul „instituțiile financiare și liber-profesioniști” se substituie cu cuvintele „entitățile raportoare”; acțiunea 2.2.1: în denumirea acțiunii, textul „ , criteriilor și factorilor stabiliți de organele cu funcții de supraveghere” se exclude; în coloana a 3-a, textul „Semestrul II, 2022” se substituie
+
+cu cuvântul „Anual”; în denumirea acțiunii 2.3.9, textul „ , inclusiv la informația cu privire la beneficiarii efectivi” se exclude; în denumirea acțiunii 3.2.1, cuvintele „celor asociate acestora” se substituie cu cuvintele „infracțiunilor predicat”; la acțiunile 1.2.3 și 1.2.4, în coloana a 4-a, textul „Ministerul Finanțelor; Camera de Stat pentru Supravegherea Marcării” se substituie cu textul „Uniunea Administratorilor Autorizați; Uniunea Națională a Executorilor Judecătorești”, iar textul „Agenția Națională pentru Reglementare în Comunicații Electronice și Tehnologia Informației;” se exclude; la acțiunile 2.1.1, 2.1.2, 2.1.3, 2.1.4, 2.1.5, 2.1.6, 2.1.7, 2.1.8, 2.1.9, 2.1.11, 2.1.12, 2.1.13, 2.1.14, 2.2.1, 2.2.2, 2.2.3, 3.1.2, 3.1.3, 3.1.8, 4.2.2, 4.2.3, 4.2.4, 4.2.5, 4.3.1, 4.3.2, 4.3.4, 4.3.5, în coloana a 4-a, textul „Ministerul Finanțelor; Camera de Stat pentru Supravegherea Marcării” se substituie cu textul „Uniunea Administratorilor Autorizați; Uniunea Națională a Executorilor Judecătorești”, iar textul „ ; Agenția Națională pentru Reglementare în Comunicații Electronice și Tehnologia Informației” se exclude.
+
+3. Anexa nr. 3 va avea următorul cuprins:
+
+Ä$QH[DQU
+
+ 7DEHOXO6WDWLVWLFDSULYLQGFHUHULOHGHDVLVWHQ‫܊‬ăMXULGLFăLQWHUQD‫܊‬LRQDOă
+
+
+
+$XWRULWDWHD FRPSHWHQWă 3URFXUDWXUD *HQHUDOă
+
+&HUHULSULPLWH
+
+1XPăUXO GHFHUHUL 
+
+1XPăUXO GHFHUHUL GHH[WUă GDUH 
+
+&HUHULvQSURFHVGH
+
+H[DPLQDUHODVIkU‫܈‬LWXO
+
+DQXOXL 
+
+1XPăUXO 1XPăUXO
+
+GHFHUHUL GHFHUHUL
+
+GHH[WUă
+
+GDUH
+
+
+
+
+
+&HUHULUHIX]DWH
+
+1XPăUXO GHFHUHUL 
+
+1XPăUXO GHFHUHUL GHH[WUă GDUH 
+
+&HUHULH[HFXWDWH
+
+1XPăUXO GHFHUHUL 
+
+1XPăUXO GHFHUHUL GHH[WUă GDUH 
+
+0LQLVWHUXO
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-XVWL‫܊‬LHL
+
+ 7DEHOXO6WDWLVWLFDSULYLQGFHUHULOHGHDVLVWHQ‫܊‬ăMXULGLFăLQWHUQD‫܊‬LRQDOă
+
+SULPLWHvQSULYLQ‫܊‬DLQIUDF‫܊‬LXQLORUGHVSăODUHDEDQLORU
+
+
+
+3HULRDGD
+
+3URFXUDWXUD*HQHUDOă
+
+1XPăUXOGH 1XPăUXOGHFHUHULGH
+
+0LQLVWHUXO-XVWL‫܊‬LHL
+
+ 1XPăUXOGHFHUHUL
+
+1XPăUXOGHFHUHUL
+
+FHUHUL
+
+H[WUăGDUH
+
+GHH[WUăGDUH
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGFHUHULOHGHDVLVWHQ‫܊‬ăMXULGLFăLQWHUQD‫܊‬LRQDOăWUDQVPLVH
+
+vQSULYLQ‫܊‬DLQIUDF‫܊‬LXQLORUGHVSăODUHDEDQLORU
+
+
+
+3HULRDGD
+
+3URFXUDWXUD*HQHUDOă
+
+0LQLVWHUXO-XVWL‫܊‬LHL
+
+1XPăUXOGH FHUHUL
+
+1XPăUXOGHFHUHULGH H[WUăGDUH
+
+1XPăUXOGHFHUHUL 1XPăUXOGHFHUHUL GHH[WUăGDUH
+
+
+
+
+
+
+
+
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGFHUHULOHGHDVLVWHQ‫܊‬ăMXULGLFăLQWHUQD‫܊‬LRQDOăSULPLWH
+
+‫܈‬LWUDQVPLVHvQSULYLQ‫܊‬DVHFKHVWUHORU‫܈‬LFRQILVFăULORU
+
+3URFXUDWXUD*HQHUDOă0LQLVWHUXO-XVWL‫܊‬LHL 
+
+
+
+$QXO
+
+1XPăUXOGHFHUHUL
+
+1XPăUXOGHFHUHUL
+
+WUDQVPLVH
+
+3ULPLWH ([HFXWDWH
+
+1XPăUXOGH
+
+9DORDUHD
+
+
+
+VHFKHVWUHFRQILVFăUL VHFKHVWUHORUFRQILV
+
+DSOLFDWH
+
+FăULORUDSOLFDWH
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGDFWLYLWDWHD6HUYLFLXOXL3UHYHQLUHD‫܈‬L&RPEDWHUHD
+
+6SăOăULL%DQLORU63&6% vQFDGUXOFRRSHUăULLLQWHUQD‫܊‬LRQDOH
+
+
+
+6ROLFLWăULSULPLWHGHFăWUH63&6%
+
+3HULRDGD
+
+1XPăUXOGHVROLFLWăULH[HFXWDWHGHFăWUH63&6%
+
+
+
+1XPăUXOGHVROLFLWăULUHIX]DWHGHFăWUH63&6%
+
+
+
+1XPăUXO GLVHPLQăULORU VSRQWDQH GH LQIRUPD‫܊‬LL SULPLWH GH FăWUH 63&6% GH OD VHUYLFLLOH
+
+
+
+VLPLODUHGLQDOWH‫܊‬ăUL
+
+1XPăUXOWRWDOGHVROLFLWăULSULPLWH
+
+
+
+1XPăUXOPHGLXGH]LOHGHH[DPLQDUHDVROLFLWăULORUSULPLWH
+
+
+
+
+
+6ROLFLWăULUHPLVHGHFăWUH63&6%
+
+3HULRDGD
+
+1XPăUXOGHVROLFLWăULUHPLVH
+
+
+
+1XPăUXOGHGLVHPLQăULVSRQWDQHUHPLVH
+
+
+
+1XPăUXOWRWDOGHVROLFLWăULUHPLVH
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGVROLFLWăULOHWUDQVPLVHGHFăWUH6HUYLFLXO3UHYHQLUHD‫܈‬L
+
+&RPEDWHUHD6SăOăULL%DQLORUSULQLQWHUPHGLXO(JPRQW6HFXUH:HE
+
+vQED]DVROLFLWăULORUSULPLWHGLQSDUWHDRUJDQHORUGHGUHSW
+
+
+
+$XWRULWDWHDFRPSHWHQWă
+
+1XPăUXOGHVROLFLWăUL
+
+3URFXUDWXUD*HQHUDOă 0LQLVWHUXO$IDFHULORU,QWHUQH
+
+
+
+
+
+
+
+&HQWUXO1D‫܊‬LRQDO$QWLFRUXS‫܊‬LH
+
+
+
+6HUYLFLXO)LVFDOGH6WDW
+
+
+
+6HUYLFLXO9DPDO
+
+
+
+6HUYLFLXOGH,QIRUPD‫܊‬LL‫܈‬L6HFXULWDWH
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGDFWLYLWDWHDRUJDQHORUFXIXQF‫܊‬LLGHVXSUDYHJKHUHvQGRPHQLXO
+
+SUHYHQLULL‫܈‬LFRPEDWHULLVSăOăULLEDQLORU‫܈‬LILQDQ‫܊‬ăULLWHURULVPXOXL%DQFD
+
+1DĠLRQDOăD0ROGRYHL&RPLVLD1DĠLRQDOăD3LHĠHL)LQDQFLDUH&DPHUD1RWDULDOă
+
+8QLXQHD$YRFDĠLORU&RQVLOLXOGHVXSUDYHJKHUHSXEOLFăDDXGLWXOXL8QLXQHD
+
+$GPLQLVWUDWRULORU$XWRUL]D‫܊‬L8QLXQHD1D‫܊‬LRQDOăD([HFXWRULORU-XGHFăWRUH‫܈‬WL 
+
+vQFDGUXOFRRSHUăULLLQWHUQD‫܊‬LRQDOH
+
+
+
+6ROLFLWăULUHPLVH
+
+3HULRDGD
+
+1XPăUXOGHVROLFLWăULUHPLVH‫܈‬LH[HFXWDWHGHFăWUHDXWRULWDWHDVWUăLQă
+
+
+
+1XPăUXOGHVROLFLWăULUHPLVH‫܈‬LUHIX]DWHGHFăWUHDXWRULWDWHDVWUăLQă
+
+
+
+3HULRDGDGHWLPSPHGLHGHUăVSXQV
+
+
+
+
+
+7DEHOXO6WDWLVWLFDFRQIRUP5HJLVWUXOXLGHVWDWDOXQLWă‫܊‬LORUGHGUHSW
+
+$JHQ‫܊‬LD6HUYLFLL3XEOLFH 
+
+
+
+8QLWă‫܊‬LGHGUHSW
+
+1XPăUXOWRWDOGHXQLWă‫܊‬LGHGUHSWvQUHJLVWUDWH
+
+
+
+1XPăUXOGHXQLWă‫܊‬LGHGUHSWvQUHJLVWUDWHvQSHULRDGDGHUDSRUWDUH
+
+
+
+1XPăUXOWRWDOGHEHQHILFLDULHIHFWLYLvQUHJLVWUD‫܊‬LDLXQLWă‫܊‬LORUGHGUHSW
+
+
+
+1XPăUXOGHEHQHILFLDULHIHFWLYLvQUHJLVWUD‫܊‬LvQSHULRDGDGHUDSRUWDUH
+
+
+
+3HULRDGD
+
+ 7DEHOXO6WDWLVWLFDSULYLQGPăVXULOHGHVXSUDYHJKHUHvQWUHSULQVHGHFăWUHRUJDQHOHFX
+
+IXQF‫܊‬LLGHVXSUDYHJKHUHvQGRPHQLXOSUHYHQLULL‫܈‬LFRPEDWHULLVSăOăULLEDQLORU‫܈‬L ILQDQ‫܊‬ăULLWHURULVPXOXL6HUYLFLXO3UHYHQLUHD‫܈‬L&RPEDWHUHD6SăOăULL%DQLORU
+
+63&6% %DQFD1DĠLRQDOăD0ROGRYHL&RPLVLD1DĠLRQDOăD3LHĠHL)LQDQFLDUH
+
+&DPHUD1RWDULDOă8QLXQHD$YRFDĠLORU&RQVLOLXOGHVXSUDYHJKHUHSXEOLFă
+
+DDXGLWXOXL8QLXQHD$GPLQLVWUDWRULORU$XWRUL]D‫܊‬L8QLXQHD1D‫܊‬LRQDOăD
+
+([HFXWRULORU-XGHFăWRUH‫܈‬WL 
+
+
+
+7LSXOHQWLWă‫܊‬LLUDSRUWRDUH
+
+1XPăUXOGHFRQWURDOHvQWHUHQWRWDOH
+
+
+
+1XPăUXOGHFRQWURDOHvQWHUHQWHPDWLFH
+
+
+
+1XPăUXO GH FRQWURDOH vQ WHUHQ vQ GRPHQLXO SUHYHQLULL ‫܈‬L FRPEDWHULL
+
+
+
+VSăOăULLEDQLORU‫܈‬LILQDQ‫܊‬ăULLWHURULVPXOXL
+
+1XPăUXOGHFRQWURDOHGLQRILFLXWRWDOH
+
+
+
+1XPăUXOGHFRQWURDOHGLQRILFLXWHPDWLFH
+
+
+
+1XPăUXO GH FRQWURDOH GLQ RILFLX vQ GRPHQLXO SUHYHQLULL ‫܈‬L FRPEDWHULL
+
+
+
+VSăOăULLEDQLORU‫܈‬LILQDQ‫܊‬ăULLWHURULVPXOXL
+
+
+
+PARTEA I
+
+ 7DEHOXO6WDWLVWLFDSULYLQGVDQF‫܊‬LXQLOHDSOLFDWHSHQWUXvQFăOFăULOHFRQVWDWDWHvQGRPHQLXO
+
+SUHYHQLULL‫܈‬LFRPEDWHULLVSăOăULLEDQLORU‫܈‬LILQDQ‫܊‬ăULLWHURULVPXOXL6HUYLFLXO 3UHYHQLUHD‫܈‬L&RPEDWHUHD6SăOăULL%DQLORU63&6% %DQFD1DĠLRQDOă
+
+ D0ROGRYHL&RPLVLD1DĠLRQDOăD3LHĠHL)LQDQFLDUH 
+
+7LSXOvQFăOFăULORULGHQWLILFDWH
+
+1XPăUXOGH 7LSXO
+
+vQFăOFăUL VDQF‫܊‬LXQLORU
+
+DSOLFDWH
+
+1HDSOLFDUHDPăVXULORUGHSUHFDX‫܊‬LHúLDPăVXULORUvQUHOD‫܊‬LLOH
+
+
+
+
+
+EDQFDUHWUDQVIURQWDOLHUH
+
+6XPD VDQF‫܊‬LXQLORU DSOLFDWH 
+
+ÌQFăOFDUHDLQWHUGLFĠLHLGHDGHVFKLGHFRQWXULDQRQLPH
+
+
+
+
+
+
+
+ÌQFăOFDUHDLQWHUGLF‫܊‬LLORUSULYLQGUHOD‫܊‬LLOHGHDIDFHUL‫܈‬LWUDQ]DF‫܊‬LLOH 
+
+
+
+
+
+DVRFLDWHDFWLYHORUYLUWXDOH
+
+1HUHVSHFWDUHDFHULQĠHORUSULYLQGLQIRUPDĠLLOHFDUHvQVRĠHVF
+
+
+
+
+
+
+
+WUDQVIHUXULOHGHIRQGXUL
+
+1HLGHQWLILFDUHDSHUVRDQHLH[SXVHSROLWLFDPHPEULORUIDPLOLHL 
+
+
+
+
+
+DFHVWHLDúLDSHUVRDQHORUDVRFLDWHSHUVRDQHLH[SXVHSROLWLF
+
+SUHFXPúLQHDSOLFDUHDSURFHGXULORUvQIXQFĠLHGHULVFXOJHQHUDW
+
+GHSHUVRDQHOHH[SXVHSROLWLFPHPEULLIDPLOLLORUDFHVWRUDúL
+
+SHUVRDQHOHDVRFLDWHSHUVRDQHORUH[SXVHSROLWLF
+
+6WDELOLUHDVDXFRQWLQXDUHDXQRUUHODĠLLGHDIDFHULFXSHUVRDQD
+
+
+
+
+
+
+
+H[SXVăSROLWLFPHPEULLIDPLOLHLDFHVWHLDúLSHUVRDQHOHDVRFLDWH
+
+SHUVRDQHLH[SXVHSROLWLFIăUăREĠLQHUHDDSUREăULLFRQGXFHULL
+
+VXSHULRDUH
+
+1HLGHQWLILFDUHDVXUVHLEXQXULORU
+
+
+
+
+
+
+
+/LSVDGHVHPQăULLSHUVRDQHORUvQYHVWLWHFXDWULEXĠLLGHH[HFXWDUH 
+
+
+
+
+
+DOHJLVODĠLHLFXSULYLUHODSUHYHQLUHDúLFRPEDWHUHDVSăOăULL
+
+EDQLORUúLILQDQĠăULLWHURULVPXOXL
+
+/LSVDHYLGHQĠHLLQIRUPDĠLLORUúLDGRFXPHQWHORU
+
+
+
+
+
+
+
+/LSVDHYLGHQĠHLWUDQ]DFĠLLORU
+
+
+
+
+
+
+
+1HLQIRUPDUHD63&6%vQWHUPHQHOHVWDELOLWHGHVSUHDFWLYLWăĠLOH 
+
+
+
+
+
+VDXWUDQ]DFĠLLOHVXVSHFWH
+
+1HLQIRUPDUHD63&6%vQWHUPHQHOHVWDELOLWHGHVSUHDFWLYLWăĠLOH 
+
+
+
+
+
+VDXWUDQ]DFĠLLOHUHDOL]DWHvQQXPHUDU
+
+1HLQIRUPDUHD63&6%vQWHUPHQHOHVWDELOLWHGHVSUHDFWLYLWăĠLOH 
+
+
+
+
+
+VDXWUDQ]DFĠLLOHUHDOL]DWHSULQYLUDPHQW
+
+1HUHVSHFWDUHDFHULQĠHORUSULYLQGFRPSOHWDUHDIRUPXODUXOXL
+
+
+
+
+
+
+
+VSHFLDO
+
+ÌQFăOFDUHDREOLJDĠLLORUGHFRQILGHQĠLDOLWDWH
+
+
+
+
+
+
+
+1HSUH]HQWDUHDLQIRUPDĠLHL‫܈‬LREVWUXF‫܊‬LRQDUHDFRQWUROXOXL
+
+
+
+
+
+
+
+1HDSUREDUHDSROLWLFLORUDFRQWURDOHORULQWHUQHúLDSURFHGXULORU 
+
+
+
+
+
+([HFXWDUHDDFWLYLWăĠLLVDXDWUDQ]DFĠLHLFRQWUDUGHFL]LHL63&6% 
+
+
+
+
+
+1HvQWUHSULQGHUHDDFĠLXQLORUSULYLQGLGHQWLILFDUHDúLHYDOXDUHD 
+
+
+
+
+
+ULVFXULORU
+
+1HH[HFXWDUHDREOLJDĠLHLGHDDSOLFDLPHGLDWPăVXULUHVWULFWLYH 
+
+
+
+
+
+1HLQIRUPDUHD63&6%GHVSUHDSOLFDUHDPăVXULORUUHVWULFWLYH
+
+
+
+
+
+
+
+1HH[HFXWDUHDGHFL]LLORUSUHVFULSĠLLORURUJDQHORUFXIXQFĠLLGH 
+
+
+
+
+
+VXSUDYHJKHUHDHQWLWăĠLORUUDSRUWRDUH
+
+ 7DEHOXO6WDWLVWLFDSULYLQGLQIRUPD‫܊‬LDWUDQVPLVăGHFăWUHHQWLWă‫܊‬LOHUDSRUWRDUH6HUYLFLXOXL
+
+3UHYHQLUHD‫܈‬L&RPEDWHUHD6SăOăULL%DQLORUvQED]DSUHYHGHULORUDUW
+
+GLQ/HJHDQUFXSULYLUHODSUHYHQLUHD‫܈‬LFRPEDWHUHD
+
+VSăOăULLEDQLORU‫܈‬LILQDQ‫܊‬ăULLWHURULVPXOXL
+
+
+
+7LSXOHQWLWă‫܊‬LL
+
+7UDQ]DF‫܊‬LLVXVSHFWH
+
+UDSRUWRDUH 1XPăUXO
+
+6XPD
+
+7UDQ]DF‫܊‬LLFXQXPHUDU
+
+1XPăUXO
+
+6XPD
+
+7UDQ]DF‫܊‬LLOLPLWDWH
+
+1XPăUXO
+
+6XPD
+
+7RWDO
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 7DEHOXO6WDWLVWLFDSULYLQGPăVXULOHDVLJXUăWRULLDSOLFDWHGHFăWUH6HUYLFLXO3UHYHQLUHD
+
+‫܈‬L&RPEDWHUHD6SăOăULL%DQLORUFRQIRUPDUWGLQ/HJHDQUFX
+
+SULYLUHODSUHYHQLUHD‫܈‬LFRPEDWHUHDVSăOăULLEDQLORU‫܈‬LILQDQ‫܊‬ăULLWHURULVPXOXL
+
+
+
+3HULRDGD
+
+
+
+1XPăUXOGHGHFL]LL
+
+
+
+9DORDUHDEXQXULORUVLVWDWH
+
+
+
+7LSXOEXQXULORUVLVWDWH
+
+
+
+1XPăUXOGHVXELHF‫܊‬LDLDSOLFăULL
+
+3HUVRDQHIL]LFH
+
+
+
+PăVXULORUDVLJXUăWRULL
+
+3HUVRDQHMXULGLFH
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGYDORULOHYDOXWDUHGHFODUDWHGHFăWUHSHUVRDQHOHIL]LFHúL
+
+MXULGLFHvQFRQIRUPLWDWHFXSUHYHGHULOHDUWúLGLQ
+
+/HJHDQUSULYLQGUHJOHPHQWDUHDYDOXWDUă
+
+6HUYLFLXO9DPDO 
+
+
+
+3HULRDGD
+
+/DLQWUDUHvQ5HSXEOLFD 0ROGRYD
+
+/DLH‫܈‬LUHGLQ5HSXEOLFD 0ROGRYD
+
+1XPăUXOGH GHFODUD‫܊‬LL
+
+9DORDUHD 1XPăUXO EXQXULORU GH GHFODUDWH GHFODUD‫܊‬LL
+
+9DORDUHD EXQXULORU GHFODUDWH
+
+1XPăUXO GH GHFODUD‫܊‬LL IDOVH
+
+1XPăUXOGH FD]XULVXVSHFWH GHVSăODUHD EDQLORU
+
+1XPăUXOGH FD]XUL VXVSHFWHGH ILQDQ‫܊‬DUHD WHURULVPXOXL
+
+6XPD WRWDOă FRQILVFDWă
+
+
+
+
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGVROLFLWăULOHGHLQIRUPD‫܊‬LLDOHRUJDQHORUGHGUHSW‫܈‬L
+
+UăVSXQVXULOH6HUYLFLXOXL3UHYHQLUHD‫܈‬L&RPEDWHUHD6SăOăULL%DQLORU
+
+
+
+$XWRULWDWHDFRPSHWHQWă
+
+1XPăUXOGH
+
+1XPăUXOGHUăVSXQVXULRIHULWH
+
+VROLFLWăULSULPLWH
+
+3URFXUDWXUD*HQHUDOă
+
+
+
+
+
+&HQWUXO1D‫܊‬LRQDO$QWLFRUXS‫܊‬LH
+
+
+
+
+
+0LQLVWHUXO$IDFHULORU,QWHUQH
+
+
+
+
+
+6HUYLFLXO)LVFDOGH6WDW
+
+
+
+
+
+6HUYLFLXO9DPDO
+
+
+
+
+
+6HUYLFLXOGH,QIRUPD‫܊‬LL‫܈‬L6HFXULWDWH
+
+
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGLQYHVWLJD‫܊‬LLOHILQDQFLDUHGHVIă‫܈‬XUDWHGHFăWUH 6HUYLFLXO3UHYHQLUHD‫܈‬L&RPEDWHUHD6SăOăULL%DQLORU63&6% 
+
+
+
+3HULRDGD
+
+
+
+,QYHVWLJD‫܊‬LLvQSURFHVGHGHVIă‫܈‬XUDUH
+
+
+
+ODVIkU‫܈‬LWGHDQ 
+
+,QYHVWLJD‫܊‬LLDUKLYDWHvQSHULRDGDGHUDSRUWDUH
+
+
+
+1XPăUXOGLVHPLQăULORU
+
+1XPăUXOWRWDO
+
+
+
+1XPăUXO GLVHPLQăULORU 
+
+UHPLVHRUJDQHORUGHGUHSW
+
+PARTEA I
+
+PARTEA I
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGLQYHVWLJD‫܊‬LLOHGHVIă‫܈‬XUDWHGHRUJDQHOHGHGUHSW
+
+
+
+,QYHVWLJD‫܊‬LL
+
+3URFXUDWXUD *HQHUDOă
+
+&HQWUXO 1D‫܊‬LRQDO $QWLFRUXS ‫܊‬LH
+
+0LQLVWH UXO $IDFHUL ORU ,QWHUQH
+
+6HUYLFL XO )LVFDO GH6WDW
+
+6HUYL FLXO 9DPDO
+
+6HUYLFLXOGH ,QIRUPD‫܊‬LL ‫܈‬L 6HFXULWDWH
+
+,QYHVWLJD‫܊‬LL
+
+,QIUDF‫܊‬LXQL 1XPăUXOWRWDOGH
+
+
+
+LQL‫܊‬LDWHvQ
+
+GHVSăODUHD FD]XUL
+
+ED]D
+
+EDQLORU
+
+LQIRUPD‫܊‬LLORU SDUYHQLWHGH OD63&6%
+
+1XPăUXOGHVXELHF‫܊‬L  SHUVRDQHIL]LFH 1XPăUXOGHVXELHF‫܊‬L 
+
+SHUVRDQHMXULGLFH
+
+,QIUDF‫܊‬LXQL 1XPăUXOWRWDOGH
+
+
+
+GH
+
+FD]XUL
+
+ILQDQ‫܊‬DUHD 1XPăUXOGHVXELHF‫܊‬L
+
+
+
+WHURULVPX SHUVRDQHIL]LFH
+
+OXL
+
+1XPăUXOGHVXELHF‫܊‬L 
+
+SHUVRDQHMXULGLFH
+
+$OWH
+
+1XPăUXOWRWDOGH
+
+
+
+LQIUDF‫܊‬LXQL FD]XUL
+
+1XPăUXOGHVXELHF‫܊‬L 
+
+SHUVRDQHIL]LFH
+
+1XPăUXOGHVXELHF‫܊‬L 
+
+SHUVRDQHMXULGLFH
+
+,QYHVWLJD‫܊‬LL
+
+,QIUDF‫܊‬LXQL 1XPăUXOWRWDOGH
+
+
+
+LQL‫܊‬LDWHvQ
+
+GHVSăODUHD FD]XUL
+
+ED]D
+
+EDQLORU
+
+1XPăUXOGHVXELHF‫܊‬L 
+
+LQIRUPD‫܊‬LLORU
+
+SHUVRDQHIL]LFH
+
+GLQDOWHVXUVH
+
+1XPăUXOGHVXELHF‫܊‬L 
+
+SHUVRDQHMXULGLFH
+
+,QIUDF‫܊‬LXQL 1XPăUXOWRWDOGH
+
+
+
+GH
+
+FD]XUL
+
+ILQDQ‫܊‬DUHD 1XPăUXOGHVXELHF‫܊‬L 
+
+WHURULVPX SHUVRDQHIL]LFH
+
+OXL
+
+1XPăUXOGHVXELHF‫܊‬L 
+
+SHUVRDQHMXULGLFH
+
+$OWH
+
+1XPăUXOWRWDOGH
+
+
+
+LQIUDF‫܊‬LXQL FD]XUL
+
+1XPăUXOGHVXELHF‫܊‬L 
+
+SHUVRDQHIL]LFH
+
+1XPăUXOGHVXELHF‫܊‬L 
+
+SHUVRDQHMXULGLFH
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGFDX]HOHSHQDOHLQL‫܊‬LDWHvQED]D
+
+DUW‫܈‬LGLQ&RGXOSHQDOQU
+
+
+
+$XWRULWDWHDFRPSHWHQWă
+
+3HULRDGD 1XPăUXOGHFD]XUL SULYLQGFDX]HOHSHQDOH LQL‫܊‬LDWHvQED]D
+
+1XPăUXOGHVXELHF‫܊‬L 1XPăUXOGHVXELHF‫܊‬L
+
+SHUVRDQHIL]LFH
+
+SHUVRDQHMXULGLFH
+
+DUW DUW DUW DUW DUW DUW
+
+3URFXUDWXUD*HQHUDOă
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&HQWUXO1D‫܊‬LRQDO$QWLFRUXS‫܊‬LH 
+
+
+
+
+
+
+
+
+
+
+
+
+
+0LQLVWHUXO$IDFHULORU,QWHUQH 
+
+
+
+
+
+
+
+
+
+
+
+
+
+6HUYLFLXO)LVFDOGH6WDW
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6HUYLFLXO9DPDO
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7RWDO
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGVHQWLQ‫܊‬HOHSHFDX]HOHSHQDOHLQL‫܊‬LDWH
+
+vQED]DDUW‫܈‬LGLQ&RGXOSHQDOQU
+
+
+
+3HULRDGD ,QIUDF‫܊‬LXQH
+
+6HQWLQ‫܊‬HSULPDLQVWDQ‫܊‬ă 
+
+6HQWLQ‫܊‬DILQDOă
+
+
+
+1XPăUXO 1XPăUXO
+
+1XPăUXO 1XPăUXOGH 1XPăUXO 1XPăUXO
+
+GHFD]XUL GHVXELHF‫܊‬L GHVXELHF‫܊‬L FD]XUL
+
+GH
+
+GHVXELHF‫܊‬L
+
+SHUVRDQH
+
+SHUVRDQH
+
+VXELHF‫܊‬L
+
+SHUVRDQH
+
+IL]LFH
+
+MXULGLFH
+
+SHUVRDQH MXULGLFH
+
+IL]LFH
+
+
+
+DUW
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DUW
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 7DEHOXO6WDWLVWLFDSULYLQGEXQXULOHLQGLVSRQLELOL]DWH‫܈‬LFRQILVFDWH 3URFXUDWXUD*HQHUDOă&HQWUXO1D‫܊‬LRQDO$QWLFRUXS‫܊‬LH
+
+$JHQ‫܊‬LDGH5HFXSHUDUHD%XQXULORU,QIUDF‫܊‬LRQDOH
+
+
+
+
+
+3HULRDGD
+
+,QIUDF‫܊‬ LXQH
+
+%XQXULvQJKH‫܊‬DWH
+
+%XQXULVHFKHVWUDWH
+
+%XQXULFRQILVFDWH
+
+1XPă UXOGH FDX]H
+
+1XPă UXOGH EXQXUL vQJKH‫܊‬D WH
+
+9DORD UHD EXQXUL ORU vQJKH‫܊‬D WH
+
+1XPă UXOGH FDX]H
+
+1XPă UXOGH EXQXUL VHFKHV WUDWH
+
+9DORD UHD EXQXUL ORU VHFKHV WUDWH
+
+1XPă UXOGH FDX]H
+
+1XPăUXO GHEXQXUL FRQILVFDWH
+
+9DORD UHD EXQX ULORU FRQILV FDWH
+
+
+
+
+
+
+
+
+
+
+
+7DEHOXO6WDWLVWLFDSULYLQGFRQILVFDUHDVSHFLDOă‫܈‬LH[WLQVă 3URFXUDWXUD*HQHUDOă  
+
+3HULRDGD ,QIUDF‫܊‬LX QH
+
+
+
+
+
+&RQILVFDUHDVSHFLDOă
+
+1XPă 1XPăUXO 9DORDUHD
+
+UXOGH EXQXULORU EXQXULORU
+
+FDX]H FRQILVFDWH FRQILVFDWH
+
+
+
+
+
+
+
+&RQILVFDUHDH[WLQVă
+
+1XPă 1XPăUXO
+
+9DORDUHD
+
+UXOGH EXQXULORU EXQXULORU
+
+FDX]H FRQILVFDWH
+
+
+
+
+
+FRQILVFDWH 
+
+´
+
+Art. II. – Prezenta hotărâre intră în vigoare la data publicării în Monitorul Oficial al Republicii Moldova.
+
+PREŞEDINTELE PARLAMENTULUI Igor GROSU
+
+Nr. 383. Chişinău, 7 decembrie 2023.
