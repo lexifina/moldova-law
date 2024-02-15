@@ -1,0 +1,17 @@
+# Hotărârea Parlamentului nr. 27 din 15.02.2024 privind demisia unui deputat în Parlament
+
+HOTĂRÂRE privind demisia unui deputat în Parlament
+
+În temeiul art. 69 alin. (2) din Constituția Republicii Moldova și al art. 2 alin. (8) din Legea nr. 39/1994 despre statutul deputatului în Parlament, Parlamentul adoptă prezenta hotărâre.
+
+Art. 1. – Se ia act de cererea de demisie a deputatului în Parlament Mihail POPȘOI, ales din partea Partidului Politic
+
+„Partidul Acțiune și Solidaritate”.
+
+Art. 2. – Se declară vacant un mandat de deputat în Parlament, care aparține Partidului Politic „Partidul Acțiune și Solidaritate”.
+
+Art. 3. – Prezenta hotărâre intră în vigoare la data adoptării. Igor GROSU
+
+PREŞEDINTELE PARLAMENTULUI
+
+Nr. 27. Chişinău, 15 februarie 2024.
