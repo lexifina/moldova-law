@@ -1,0 +1,45 @@
+# Legea nr. 29 din 27.02.2025 pentru ratificarea Acordului de grant dintre Republica Moldova, Întreprinderea de Stat „Moldelectrica” și Banca Europeană pentru Reconstrucție și Dezvoltare pentru realizarea proiectului „Interconectarea rețelelor de energie electrică dintre Republica Moldova și România, Faza II”
+
+LEGE pentru ratificarea Acordului de grant dintre Republica Moldova, Întreprinderea de Stat „Moldelectrica” și Banca Europeană pentru Reconstrucție și Dezvoltare pentru realizarea proiectului „Interconectarea rețelelor de energie electrică dintre Republica Moldova și România, Faza II”
+
+Parlamentul adoptă prezenta lege organică.
+
+Art. 1. – Se ratifică Acordul de grant dintre Republica Moldova, Întreprinderea de Stat „Moldelectrica” și Banca Europeană pentru Reconstrucție și Dezvoltare pentru realizarea proiectului „Interconectarea rețelelor de energie electrică dintre Republica Moldova și România, Faza II”, semnat la Chișinău la 6 februarie 2025.
+
+Art. 2. – Guvernul va întreprinde măsurile necesare pentru realizarea prevederilor acordului menționat.
+
+Art. 3. – Ministerul Justiției va întocmi și va remite Băncii Europene pentru Reconstrucție și Dezvoltare, prin canale diplomatice, opinia legală privind acordul nominalizat.
+
+Art. 4. – Ministerul Afacerilor Externe va notifica Banca Europeană pentru Reconstrucție și Dezvoltare cu privire la ratificarea acordului menționat.
+
+Art. 5. – Prezenta lege intră în vigoare la data publicării în Monitorul Oficial al Republicii Moldova.
+
+$&25''(*5$17 QLWUH5HSXEOLFD0ROGRYD,QWUHSULQGHUHDGH6WDWÄ0ROGHOHFWULFD´VL %DQFD(XURSHDQDSHQWUX5HFRQVWUXFWLHVL'H]YROWDUH SHQWUXUHDOL]DUHDSURLHFWXOXLÄ,QWHUFRQHFWDUHDUHWHOHORUGHFQHUJLHHLHFWULFD GLQWUH5HSXEOLFD0ROGRYDVL5RPDQLD)D]Dɉ´ &KLVLQDXIHEUXDULH hd/>/ZK&//> $&25''(*5$17 ,QWHUFRQHFWDUHDUF_FOHORUGHHQHUJLHHOHFWULFLLGLQWUH5HSXEOLFD0ROGRYD 5RPDQLDID]D,,
+
+LQWUH 5(38%/,&$02/'29$ ,175(35,1'(5($'(67$702/'(/(&75,&$ %$1&$(8523($1$ 3(17585(&216758&766,'(=92/7$5( LQFHHDFHSULYHVWHJUDQWXOLQYHVWLWLRQDO DFRUGDWGLQ)RQGXO%(5'8(0ROGRYD5RPDQLD(80322
+
+'LQGDWD> BBBBBBBBBBBBBBBBBBB @
+
+$&25''(*5$17 $&25'GLQGDWD>BBBBBBBBBBB @LQWUH5(38%/,&$02/'29$6XYHUDQXO´  ,175(35,1'(5($'(67$702/'(/(&75,&$(QWLWDWHD3URLHFWXOXL "L %$1&$(8523($1$3(17585(&216758&76'(=92/7$5( %DQFDVDX%(5'´ 
+
+,1758&$7
+
+35($0%8/
+
+$  %(5'HVWHɨLQVWLWXWHIPDQFLDUDLQWHUQDILRQDODLQILLQIDWDLQWHPHLXOGUFSWXLXL LQWHUQDWLRQDOLQFRQIRUPLWDWHFX$FRUGXOGHLQILLQIDUHD%DQFLL(XURSHQHSHQWUX 5HFRQVWUXFILHL'H]YROWDUH%DQFD(XURSHDQVSHQWUX5HFRQVWUXFILHL'H]YROWDUH  $FRUGGHLQILLQIDUHD%DQFLL GLQ29PDL
+
+%  6XYHUDQXODVROLFLWDWDVLVWHQIDSHQWUXILQDQ_DUHDXQHLSDUILD3URLHFWXOXLDDFXP HVWHGHILQLWLQFRQWLQXDUH FDUHDIRVWFRQFHSXWSHQWUXDRIHULDVLVWHQWDODFRQVWUXHWLD FFKLSDUHDLPSOHPHQWDUHDLQWHUFRQHFW6ULLUHWHOHORUGHHQHUJLHHOHFWULFDLQWUH5FSXEOLFD 0ROGRYD"L5RPDQLD6XYHUDQXODFRQILUPDWFD0LQLVWHUXO(QHUJLHLYDUHVSRQVDELO SHQWUXVXSUDYHJKHUHDJHQHUDODVLLPSOHPHQWDUHDSURLHFWXOXL
+
+&  /DPDUWLH%DQFDDLQFKHLDWXQDFRUGGHLPSUXPXWFX6XYHUDQXOLQHDOLWDWHD DFHVWXLDGH'HELWRULQWHPHLXOFDUXLD%DQFDDIRVWGHDFRUGVDDFRUGHXQLPSUXPXWLQ YDORDUHGHSDQDOD(85(treizeci de miliaane opt sute de mil de euro)SHQWUX ILQDQWDUHDXQHLSDUWLD3URLHFWXOXLDVWIHOFXPHVWHGHVFULVLQ$QH[DODDFHVWD3URMHFW¶  VXEUH]HUYDWHUPHQLORULFRQGLWLLORUVWDELOLWHLQDFRUGXOGHLPSUXPXWFDUHSRWIO PRGLILFDWHGLQFDQGLQFDQG$FRUGGH,PSUXPXW´ 
+
+'  0LMORDFHOHILQDQFLDUHSURYHQLWHGLQ$FRUGXOGH,PSUXPXWDXIRVWUHFUHGLWDWHGH FDWUH6XYHUDQFDWUF(QWLWDWHD3URLHFWXOXLSHQWUXLPSOHPHQWDUHD3URLHFWXOXLLQ FRQIRUPLWDWHFXWHUPHQLLVLFRQGLILLOHXQXLDFRUGGHUHFUHGLWDUHLQWUH6XYHUDQVL(QWLWDWHD 3URLHFWXOXLDVWIHOFXPDIRVWPRGLILFDWGLQFDQGLQFDQG$FRUGGH,PSUXPXW 6XEVLGLDU´ 
+
+(  /DPDUWLH%DQFDDLQFKHLDWXQDFRUGGHSURLHFWFX(QWLWDWHD3URLHFWXOXL DVWIHOFXPDIRVWPRGLILFDWGLQFDQGLQFDQG$FRUGGH3URLFFW LQWHPHLXOFDUXLDGDW ILLQGIDSWXOFD%DQFDLQFKHLH$FRUGXOGH,PSUXPXWLSUH]HQWXO$FRUG(QWLWDWHD 3URLHFWXOXLDIRVWGHDFRUGVDUHDOL]H]H3URLHFWXOLQFRQIRUPLWDWHFXWHUPHQLLVLFRQGLILLOH $FRUGXOXLGH3URLHFW
+
+)  /DGHFHPEULH6XYHUDQXODFRQWUDFWDWXQLPSUXPXWGHOD%DQFD(XURSHDQV GH,QYHVWLWLLLQYDORDUHGHɁɈɈɈɈɈɈ(85(treizeci de miliocme opt sute de mH de euro) SHQWUXDRIHULDVLVWHQWDODILQDQIDUHD3URLHFWXOXLVXEUH]HUYDWHUPHQLORU"LFRQGLWLLORU VWDELOLWHLQWUXQDFRUG$FRUGGH,PSUXPXWDO%( LQWUH6XYHUDQLQHDOLWDWHDVDGH 'HELWRUVL%DQFD(XURSHDQDGH,QYHVWLILL
+
+DFRUGGLQGHFHPEULHFDUHSRDWHILPRGLILFDWGLQFDQGLQFDQG¶ $WIS9GX0HQFQ
+
+PREŞEDINTELE PARLAMENTULUI Igor GROSU
+
+Nr. 29. Chişinău, 27 februarie 2025.
