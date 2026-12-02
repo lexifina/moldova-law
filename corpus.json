@@ -1,0 +1,17 @@
+{
+ "corpus": "md/national/acts",
+ "path": "moldova/national/acts",
+ "acts": 1,
+ "future_branch": "viitor",
+ "publisher": "Registrul de stat al actelor juridice (Ministerul Justiției)",
+ "name": "Moldova",
+ "code": "MD",
+ "language": "ro",
+ "coverage": "1 acts, 3 dated versions from 2006-07-14 to 2024-10-20",
+ "history": "in-force",
+ "history_from": "2006-07-14",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: Registrul de stat al actelor juridice (Ministerul Justiției).",
+ "in_force_trailer": "In-force"
+}
