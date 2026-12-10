@@ -184,3 +184,5 @@ Constituția · 3 versions, from 2006-07-14 (latest in force: 2024-10-20) · <ht
 | Art. VI (dispoziții tranzitorii) | [tranz-06.md](tranz-06.md) | 1 | 2024-10-20 |
 | Art. VII (dispoziții tranzitorii) | [tranz-07.md](tranz-07.md) | 1 | 2024-10-20 |
 | Art. VIII (dispoziții tranzitorii) | [tranz-08.md](tranz-08.md) | 0 |  |
+
+- `notes.json`: the United Nations human rights treaties to which the Republic of Moldova is a party (Article 4), from the ratification status page of the Office of the United Nations High Commissioner for Human Rights, retrieved 2026-12-10.

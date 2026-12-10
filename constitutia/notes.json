@@ -1,0 +1,102 @@
+{
+  "status": [],
+  "notes": [],
+  "ratified_treaties": {
+    "provision": "Articolul 4",
+    "basis": "Article 4 requires the constitutional provisions on human rights to be interpreted and applied in accordance with the Universal Declaration of Human Rights and the covenants and treaties to which the Republic of Moldova is a party, and gives those treaties priority over domestic law.",
+    "publisher": "Office of the United Nations High Commissioner for Human Rights",
+    "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=142&Lang=EN",
+    "retrieved": "2026-12-10",
+    "sha256": "cfa17fa1538e4f7d4613b89418277505ba5413ec159967830861d2172b6cd1bf",
+    "treaties": [
+      {
+        "treaty": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+        "abbreviation": "CAT",
+        "signature": null,
+        "date": "1995-11-28",
+        "action": "accession",
+        "entry_into_force": "1995-12-28"
+      },
+      {
+        "treaty": "Optional Protocol of the Convention against Torture",
+        "abbreviation": "CAT-OP",
+        "signature": "2005-09-16",
+        "date": "2006-07-24",
+        "action": "ratification",
+        "entry_into_force": "2006-11-23"
+      },
+      {
+        "treaty": "International Covenant on Civil and Political Rights",
+        "abbreviation": "CCPR",
+        "signature": null,
+        "date": "1993-01-26",
+        "action": "accession",
+        "entry_into_force": "1993-04-26"
+      },
+      {
+        "treaty": "Second Optional Protocol to the International Covenant on Civil and Political Rights aiming to the abolition of the death penalty",
+        "abbreviation": "CCPR-OP2-DP",
+        "signature": null,
+        "date": "2006-09-20",
+        "action": "accession",
+        "entry_into_force": "2006-12-20"
+      },
+      {
+        "treaty": "Convention on the Elimination of All Forms of Discrimination against Women",
+        "abbreviation": "CEDAW",
+        "signature": null,
+        "date": "1994-07-01",
+        "action": "accession",
+        "entry_into_force": "1994-07-31"
+      },
+      {
+        "treaty": "International Convention on the Elimination of All Forms of Racial Discrimination",
+        "abbreviation": "CERD",
+        "signature": null,
+        "date": "1993-01-26",
+        "action": "accession",
+        "entry_into_force": "1993-02-25"
+      },
+      {
+        "treaty": "International Covenant on Economic, Social and Cultural Rights",
+        "abbreviation": "CESCR",
+        "signature": null,
+        "date": "1993-01-26",
+        "action": "accession",
+        "entry_into_force": "1993-04-26"
+      },
+      {
+        "treaty": "Convention on the Rights of the Child",
+        "abbreviation": "CRC",
+        "signature": null,
+        "date": "1993-01-26",
+        "action": "accession",
+        "entry_into_force": "1993-02-25"
+      },
+      {
+        "treaty": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflict",
+        "abbreviation": "CRC-OP-AC",
+        "signature": "2002-02-08",
+        "date": "2004-04-07",
+        "action": "ratification",
+        "entry_into_force": "2004-05-07"
+      },
+      {
+        "treaty": "Optional Protocol to the Convention on the Rights of the Child on the sale of children child prostitution and child pornography",
+        "abbreviation": "CRC-OP-SC",
+        "signature": "2002-02-08",
+        "date": "2007-04-12",
+        "action": "ratification",
+        "entry_into_force": "2007-05-12"
+      },
+      {
+        "treaty": "Convention on the Rights of Persons with Disabilities",
+        "abbreviation": "CRPD",
+        "signature": "2007-03-30",
+        "date": "2010-09-21",
+        "action": "ratification",
+        "entry_into_force": "2010-10-21"
+      }
+    ]
+  }
+}

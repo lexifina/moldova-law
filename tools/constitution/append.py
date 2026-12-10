@@ -30,10 +30,18 @@ What it does:
    before HEAD's committer date). The Declaration (adopted 1948-12-10) is dated 1970-01-01 noon, the true date in
    the In-force trailer. The Charter text, which includes its amendments, is dated noon (-04:00, New York) on
    1973-09-24, the day the last amendment (to Article 61) came into force, as the page's note on amendments says.
+--part ratified writes constitutia/notes.json instead: the list of United Nations human rights treaties to which
+the Republic of Moldova is a party (Article 4 names "the covenants and treaties to which the Republic of Moldova is
+a party"), from the ratification status page of the Office of the United Nations High Commissioner for Human
+Rights (RATIFIED['url'], checked against its sha256). Each table row of that page whose ratification column holds a
+date becomes one entry (treaty, abbreviation, signature, ratification or accession date and kind, entry into
+force). It adds one line about the file to constitutia/README.md. --commit dates the commit noon (+02:00) on the
+retrieval day, the day the list describes.
 """
 import argparse
 import hashlib
 import html
+import json
 import os
 import re
 import subprocess
@@ -170,13 +178,61 @@ def build(part, src):
     return out
 
 
+RATIFIED = dict(url='https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=142&Lang=EN',
+                file='ohchr142.html', sha256='cfa17fa1538e4f7d4613b89418277505ba5413ec159967830861d2172b6cd1bf',
+                retrieved='2026-12-10', date='2026-12-10T12:00:00+02:00')
+README_LINE = ('- `notes.json`: the United Nations human rights treaties to which the Republic of Moldova is a party '
+               '(Article 4), from the ratification status page of the Office of the United Nations High Commissioner '
+               'for Human Rights, retrieved 2026-12-10.')
+MONTHS = dict(Jan=1, Feb=2, Mar=3, Apr=4, May=5, Jun=6, Jul=7, Aug=8, Sep=9, Oct=10, Nov=11, Dec=12)
+
+
+def iso(d):
+    m = re.fullmatch(r'(\d{2}) (\w{3}) (\d{4})', d)
+    return '%s-%02d-%s' % (m.group(3), MONTHS[m.group(2)], m.group(1)) if m else None
+
+
+def ratified(src):
+    page = Path(src) / RATIFIED['file']
+    if not page.exists():
+        req = urllib.request.Request(RATIFIED['url'], headers={'User-Agent': 'Mozilla/5.0'})
+        page.write_bytes(urllib.request.urlopen(req, timeout=60).read())
+    raw = page.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != RATIFIED['sha256']:
+        sys.exit('unexpected source file: sha256 ' + hashlib.sha256(raw).hexdigest())
+    treaties = []
+    kinds = {'a': 'accession', 'd': 'succession'}
+    for row in re.findall(r'<tr[^>]*>(.*?)</tr>', raw.decode('utf-8'), re.S):
+        c = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).strip()
+             for x in re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)]
+        if len(c) < 10 or 'Moldova' not in c[0]:
+            continue
+        m = re.fullmatch(r'(\d{2} \w{3} \d{4})(?: \((\w)\))?', c[6])
+        if not m:
+            continue
+        treaties.append(dict(treaty=c[3], abbreviation=c[4], signature=iso(c[5]), date=iso(m.group(1)),
+                             action=kinds.get(m.group(2), 'ratification'), entry_into_force=iso(c[9])))
+    if not treaties:
+        sys.exit('no ratified treaty found')
+    notes = dict(status=[], notes=[], ratified_treaties=dict(
+        provision='Articolul 4',
+        basis='Article 4 requires the constitutional provisions on human rights to be interpreted and applied in '
+              'accordance with the Universal Declaration of Human Rights and the covenants and treaties to which '
+              'the Republic of Moldova is a party, and gives those treaties priority over domestic law.',
+        publisher='Office of the United Nations High Commissioner for Human Rights', source=RATIFIED['url'],
+        retrieved=RATIFIED['retrieved'], sha256=RATIFIED['sha256'], treaties=treaties))
+    return json.dumps(notes, ensure_ascii=False, indent=2) + '\n'
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--src', required=True)
-    ap.add_argument('--part', choices=sorted(PARTS), required=True)
+    ap.add_argument('--part', choices=sorted(PARTS) + ['ratified'], required=True)
     ap.add_argument('--check', action='store_true')
     ap.add_argument('--commit', action='store_true')
     args = ap.parse_args()
+    if args.part == 'ratified':
+        return main_ratified(args)
     c = PARTS[args.part]
     files, out = build(args.part, args.src), c['out']
     if args.check:
@@ -197,6 +253,33 @@ def main():
                'In-force: %s\nSource: %s\nKind: reference\n') % (
             c['title'], ' Adopted before 1970, so dated 1970-01-01; the true date is in the In-force trailer.'
             if c['date'].startswith('1970') else '', c['in_force'], c['url'])
+        subprocess.run(['git', '-c', 'user.name=Lexifina', '-c', 'user.email=moldova-law@lexifina.com',
+                        'commit', '-q', '-m', msg], check=True, env=env)
+
+
+def main_ratified(args):
+    text, notes, readme = ratified(args.src), Path('constitutia/notes.json'), Path('constitutia/README.md')
+    if args.check:
+        same = subprocess.run(['git', 'show', 'HEAD:constitutia/notes.json'],
+                              capture_output=True).stdout.decode('utf-8') == text
+        print('notes.json %s HEAD' % ('matches' if same else 'differs from'))
+        return
+    notes.write_bytes(text.encode('utf-8'))
+    body = readme.read_bytes().decode('utf-8')
+    if README_LINE not in body:
+        readme.write_bytes((body.rstrip('\n') + '\n\n' + README_LINE + '\n').encode('utf-8'))
+    print(len(json.loads(text)['ratified_treaties']['treaties']), 'treaties written')
+    if args.commit:
+        head = int(subprocess.run(['git', 'log', '-1', '--format=%ct'], capture_output=True, text=True).stdout)
+        env = dict(os.environ, GIT_AUTHOR_NAME='Office of the United Nations High Commissioner for Human Rights',
+                   GIT_AUTHOR_EMAIL='treaty-status-142@ohchr.invalid', GIT_AUTHOR_DATE=RATIFIED['date'],
+                   GIT_COMMITTER_DATE='@%d +0000' % max(int(time.time()), head + 1))
+        subprocess.run(['git', 'add', '--sparse', '--', 'constitutia/notes.json', 'constitutia/README.md',
+                        'tools/constitution/append.py'], check=True)
+        msg = ('Constitution, Article 4: human rights treaties to which the Republic of Moldova is a party\n\n'
+               'List from the ratification status page of the Office of the United Nations High Commissioner for '
+               'Human Rights, as retrieved on %s.\n\nIn-force: %s\nSource: %s\nKind: documentation\n') % (
+            RATIFIED['retrieved'], RATIFIED['retrieved'], RATIFIED['url'])
         subprocess.run(['git', '-c', 'user.name=Lexifina', '-c', 'user.email=moldova-law@lexifina.com',
                         'commit', '-q', '-m', msg], check=True, env=env)
 
